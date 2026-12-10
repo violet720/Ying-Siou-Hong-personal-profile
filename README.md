@@ -39,7 +39,7 @@ https://violet720.github.io/Ying-Siou-Hong-personal-profile/
 
 ## Project Inventory｜GitHub 專案總覽
 
-截至 2026 年 12 月，GitHub 帳號中共有 **7 個專案儲存庫**，包含已公開的網站、持續開發的系統雛型，以及個人檔案與學習紀錄。並非每個儲存庫都代表獨立的正式產品。
+目前選列 **5 個主要作品**，涵蓋已上線的網站、持續開發的資訊系統原型與個人創作；本個人網站及 GitHub 學習總覽不列入作品清單。
 
 | 專案 | 類型 | 主要方向 |
 | --- | --- | --- |
@@ -48,8 +48,6 @@ https://violet720.github.io/Ying-Siou-Hong-personal-profile/
 | [Requirement Translator](https://github.com/violet720/Requirement-Translator) | 需求分析工具雛型 | 規則式需求辨識、跨角色溝通 |
 | [WordSpark](https://github.com/violet720/WordSpark-An-Interactive-Vocabulary-Learning-App) | 互動式單字學習網頁 | 教育科技、題庫、遊戲化設計 |
 | [Violet's Literature｜尚未裝訂。](https://github.com/violet720/Violet-s-Literature) | 個人文學網站 | 寫作、影像、數位典藏與設計 |
-| [Personal Profile](https://github.com/violet720/Ying-Siou-Hong-personal-profile) | Hugo 個人網站（本專案） | 跨領域經歷、作品集、網站開發 |
-| [Show Me What to Do](https://github.com/violet720/show-me-what-to-do) | GitHub 學習與作品總覽 | 專案紀錄、探索與成長歷程 |
 
 ## Current Projects
 
@@ -109,36 +107,6 @@ https://violet720.github.io/WordSpark-An-Interactive-Vocabulary-Learning-App/
 - Interactive vocabulary practice
 - Teaching × Technology
 - Learning experience design
-
----
-
-### Show Me What to Do
-一個集中整理自主專案、學習內容、寫作與思考的 GitHub 個人總覽。它是探索歷程的入口，不是另一套已部署的應用程式。
-
-Repository:  
-https://github.com/violet720/show-me-what-to-do
-
-**Focus**
-- Project Archive
-- Self-directed Learning
-- Personal Knowledge Organization
-
----
-
-### Personal Profile
-以 Hugo 架設的個人介紹與作品集網站。
-
-用來整理我的學習背景、工作經歷、專案、跨領域探索，以及從公共行政走向不同領域的學習過程。
-
-Website:  
-https://violet720.github.io/Ying-Siou-Hong-personal-profile/
-
-**Focus**
-- Personal portfolio
-- Hugo
-- HTML / CSS / JavaScript
-- GitHub Actions
-- GitHub Pages
 
 ---
 
