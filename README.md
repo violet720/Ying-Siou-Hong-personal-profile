@@ -37,6 +37,20 @@ https://violet720.github.io/Ying-Siou-Hong-personal-profile/
 
 > 上述為個人持續進行的專案與學習紀錄，並非專為研究所面試建立；功能已實作不代表已完成使用者驗證或產生可量化的公共影響。
 
+## Project Inventory｜GitHub 專案總覽
+
+截至 2026 年 12 月，GitHub 帳號中共有 **7 個專案儲存庫**，包含已公開的網站、持續開發的系統雛型，以及個人檔案與學習紀錄。並非每個儲存庫都代表獨立的正式產品。
+
+| 專案 | 類型 | 主要方向 |
+| --- | --- | --- |
+| [Xibei Stories｜曾文溪北，沓沓仔行](https://github.com/violet720/xibei-stories-) | 互動式地方文化網站 | 公共行政 × 資訊管理、資訊治理、3D 導覽 |
+| [Violet's MIS Lab](https://github.com/violet720/violet-mis-lab) | 持續建置的知識庫 | MIS、資訊架構、系統與組織管理 |
+| [Requirement Translator](https://github.com/violet720/Requirement-Translator) | 需求分析工具雛型 | 規則式需求辨識、跨角色溝通 |
+| [WordSpark](https://github.com/violet720/WordSpark-An-Interactive-Vocabulary-Learning-App) | 互動式單字學習網頁 | 教育科技、題庫、遊戲化設計 |
+| [Violet's Literature｜尚未裝訂。](https://github.com/violet720/Violet-s-Literature) | 個人文學網站 | 寫作、影像、數位典藏與設計 |
+| [Personal Profile](https://github.com/violet720/Ying-Siou-Hong-personal-profile) | Hugo 個人網站（本專案） | 跨領域經歷、作品集、網站開發 |
+| [Show Me What to Do](https://github.com/violet720/show-me-what-to-do) | GitHub 學習與作品總覽 | 專案紀錄、探索與成長歷程 |
+
 ## Current Projects
 
 ### Xibei Stories｜曾文溪北，沓沓仔行
@@ -95,6 +109,19 @@ https://violet720.github.io/WordSpark-An-Interactive-Vocabulary-Learning-App/
 - Interactive vocabulary practice
 - Teaching × Technology
 - Learning experience design
+
+---
+
+### Show Me What to Do
+一個集中整理自主專案、學習內容、寫作與思考的 GitHub 個人總覽。它是探索歷程的入口，不是另一套已部署的應用程式。
+
+Repository:  
+https://github.com/violet720/show-me-what-to-do
+
+**Focus**
+- Project Archive
+- Self-directed Learning
+- Personal Knowledge Organization
 
 ---
 
