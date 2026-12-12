@@ -236,3 +236,7 @@ static/ ─────────────┘         ▲
 ## 07. Notes｜學習紀錄
 
 [HackMD｜Learning Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze)：MIS、計算機概論、資料結構、作業系統、系統分析、專案管理與研究筆記。
+
+## Scope & Limitations｜專案範圍與限制
+
+本 repository 為個人作品集與技術實作紀錄，不代表已完成商用產品驗收、正式資安稽核或第三方專業認證。各專案的功能、測試與安全檢查以其原始碼和紀錄所涵蓋的範圍為準；CI 通過、CodeQL 警示修復或 SHA-256 比對成功，不代表系統沒有其他缺陷，也不代表已驗證實際使用成效。後續改進項目列於 Continuous Improvement，尚未完成者不視為既有功能。
