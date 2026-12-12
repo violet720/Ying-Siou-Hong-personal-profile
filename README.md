@@ -212,12 +212,26 @@ static/ ─────────────┘         ▲
 3. GitHub Actions 在 Ubuntu runner 執行 Hugo build。
 4. 成功後部署至 GitHub Pages。
 
-## 06. Roadmap｜後續開發
+## 06. Continuous Improvement｜持續優化
 
-- 增加代表專案的截圖、可重現操作與測試結果。
-- 擴充 JSON 關聯檢查與瀏覽器回歸測試。
-- 持續整理 DOM XSS、第三方依賴與 CSP 等安全議題。
-- 以使用者測試驗證資訊導覽和操作流程。
+本網站與各自主專案分開維護。以下紀錄已完成的改善，以及後續待驗證與實作的項目；未完成的工作不列為現有功能。
+
+| Scope | Item | Status | Next Action |
+| --- | --- | --- | --- |
+| Personal Portfolio | GitHub Actions 自動建置與 Pages 部署 | 已實作 | 檢查建置結果及網站連結是否正常 |
+| Personal Portfolio | 響應式排版、中文行距與字距 | 已調整 | 於桌面與手機實際檢查可讀性、版面溢出 |
+| Personal Portfolio | README 技術與專案資訊 | 持續維護 | 隨功能變更更新文件及對應證據連結 |
+| Project Portfolio | 代表作品展示 | 待補強 | 加入截圖、操作流程與可重現的測試方式 |
+| Xibei Stories | JSON SHA-256 基準比對及 Ubuntu CI | 已實作 | 補充資料異動的負向測試與基準值審查流程 |
+| Xibei Stories | 資料關聯驗證與瀏覽器回歸測試 | 待擴充 | 將關聯檢查、關鍵互動測試納入 CI |
+| Xibei Stories | 前端安全控制 | 待強化 | 檢查 DOM XSS 資料流、第三方資源與 CSP 相容性 |
+| Xibei Stories | 使用者操作與內容理解 | 待驗證 | 設計任務測試，記錄成功率、錯誤與使用回饋 |
+
+### Maintenance Notes｜維護原則
+
+- 修改功能時同步更新對應 README；技術聲明以程式碼、測試或 PR 紀錄為依據。
+- 安全警示修復保留問題、修正方式與驗證結果，不以單次掃描通過代表整體安全。
+- 以測試結果決定下一輪修改；未經使用者驗證的介面設計不宣稱已有成效。
 
 ## 07. Notes｜學習紀錄
 
