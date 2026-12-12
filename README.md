@@ -8,6 +8,7 @@
 **實作方向：** 需求分析、系統與流程規劃、前端開發、資料管理、自動化測試、資訊安全  
 **線上網站：** [Ying-Siou Hong｜Personal Profile](https://violet720.github.io/Ying-Siou-Hong-personal-profile/)  
 **GitHub：** [@violet720](https://github.com/violet720)  
+**LinkedIn：** [Ying-Siou Hong](https://www.linkedin.com/in/ying-siou-hong-1b972844b/)  
 **學習筆記：** [HackMD｜Learning Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze)  
 **Web Development**
 
