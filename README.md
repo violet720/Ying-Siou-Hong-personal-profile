@@ -1,162 +1,150 @@
-# Ying-Siou Hong｜Personal Portfolio
+# Ying-Siou Hong / Personal Portfolio
 
-> **Public Administration × Information Management**  
-> **From Real-World Problems to Practical Solutions.**  
-> 從公共議題與組織需求出發，以資訊系統實作、資料治理與安全驗證回應問題。
+**Public Administration × Information Management**
 
-**個人網站：** [Ying-Siou Hong｜Personal Profile](https://violet720.github.io/Ying-Siou-Hong-personal-profile/)  
-**學習筆記：** [HackMD｜Learning Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze)  
-**代表專案：** [Xibei Stories｜《曾文溪北，沓沓仔行》](https://github.com/violet720/xibei-stories-)
+[Portfolio](https://violet720.github.io/Ying-Siou-Hong-personal-profile/) · [GitHub](https://github.com/violet720) · [Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze)
 
-## 專案摘要｜Overview
+國立東華大學公共行政學系畢業。關注組織流程、地方文化資訊及需求溝通，目前透過自主專案實作資訊系統，主要工作涵蓋需求整理、資料結構、前端介面、測試與版本管理。
 
-這是我的個人履歷與作品集網站，記錄從**國立東華大學公共行政學系**跨領域學習**資訊管理**的歷程。公共行政訓練讓我思考公共價值、利害關係人與治理責任；資訊管理則提供需求分析、資訊架構、資料管理與系統設計的實作方法。
+## 01. Projects
 
-本網站以 **Hugo** 建置，使用 HTML、CSS 規劃介面，並透過 **GitHub Actions** 自動部署至 **GitHub Pages**。各個自主專案則分別累積前端互動、需求澄清、資料完整性驗證、軟體測試與應用程式安全經驗。開發過程結合個人規劃、測試與 AI 輔助程式實作、除錯。
-
-### 本作品集希望回答的問題
-
-> **如何從公共行政對組織與社會問題的理解出發，運用資訊管理的方法，設計出能被操作、維護與驗證的數位解決方案？**
-
-這是個人跨領域探索的核心問題，而非已完成實證研究的結論。
-
-## 01｜跨領域定位（Public Administration × Information Management）
-
-| 公共行政視角 | 資訊管理與工程回應 | 專案例子 |
-| --- | --- | --- |
-| 地方發展、文化能見度與公共價值 | 資訊架構、互動導覽、內容治理 | [Xibei Stories](https://github.com/violet720/xibei-stories-) |
-| 資訊可信度、責任歸屬與變更管理 | 來源整理、資料完整性驗證、版本紀錄 | Xibei Stories 的 SHA-256 與 CI |
-| 組織溝通、利害關係人與需求落差 | 需求澄清、規則分析、確認流程設計 | [Requirement Translator](https://github.com/violet720/Requirement-Translator) |
-| 教學現場的學習需求 | 互動式練習、題庫與操作流程規劃 | [WordSpark](https://github.com/violet720/WordSpark-An-Interactive-Vocabulary-Learning-App) |
-
-**定位重點：** 我的目標不是把公共行政與寫程式分成兩條獨立經歷，而是練習將需求、流程與治理問題轉化為可檢驗的資訊系統設計。
-
-## 02｜作品總覽（Project Portfolio）
-
-| 專案 | 內容與目標 | 技術／核心方法 | 入口 |
+| Project | Scope | Stack / Practice | Links |
 | --- | --- | --- | --- |
-| **Xibei Stories｜曾文溪北，沓沓仔行** | 整合臺南溪北的地方文化資訊，以 3D／2D 導覽、故事與互動探索提供入口 | JavaScript、Three.js、JSON、SHA-256、CodeQL、GitHub Actions | [網站](https://violet720.github.io/xibei-stories-/) · [README](https://github.com/violet720/xibei-stories-) |
-| **Requirement Translator** | 釐清模糊需求，探索跨角色需求溝通與確認流程 | JavaScript、規則式分析、需求工程 | [Repository](https://github.com/violet720/Requirement-Translator) |
-| **WordSpark** | 從英語教學情境出發設計互動單字練習 | 前端互動、題庫與學習流程規劃 | [網站](https://violet720.github.io/WordSpark-An-Interactive-Vocabulary-Learning-App/) |
-| **Violet's MIS Lab** | 持續整理 MIS、系統分析、ERP 與資訊系統知識 | Docusaurus、Markdown、知識架構 | [網站](https://violet720.github.io/violet-mis-lab/) |
-| **Violet's Literature｜尚未裝訂。** | 保存文字創作，實踐個人數位空間與版面設計 | 網頁設計、內容組織 | [網站](https://violet720.github.io/Violet-s-Literature/) |
+| **Xibei Stories**《曾文溪北，沓沓仔行》 | 臺南溪北文化資訊整合；12 個行政區、3D／2D 探索與故事導覽 | JavaScript、Three.js、JSON、Node.js、GitHub Actions、CodeQL | [Live](https://violet720.github.io/xibei-stories-/) / [Source & Docs](https://github.com/violet720/xibei-stories-) |
+| **Requirement Translator** | 模糊需求辨識、澄清問題與確認流程原型 | JavaScript、Rule-based analysis | [Source](https://github.com/violet720/Requirement-Translator) |
+| **WordSpark** | 英語單字互動練習與題庫 | HTML、CSS、JavaScript | [Live](https://violet720.github.io/WordSpark-An-Interactive-Vocabulary-Learning-App/) |
+| **Violet's MIS Lab** | MIS、ERP、系統分析與資訊管理知識整理 | Docusaurus、Markdown | [Live](https://violet720.github.io/violet-mis-lab/) |
+| **Violet's Literature**《尚未裝訂。》 | 個人寫作與數位內容展示 | Web UI、內容架構 | [Live](https://violet720.github.io/Violet-s-Literature/) |
 
-各專案的細節、限制與開發紀錄以其個別 repository 為準；本 README 主要提供跨專案導覽。
+## 02. Engineering Practice
 
-## 03｜工程能力與開發實務（Engineering Practice）
+以下列出已在專案中使用的工具與流程。具體實作請以原始碼、PR 與測試紀錄為準。
 
-| 面向 | 已實作的工作 | 可查閱的紀錄 |
+| Area | Implementation | Reference |
 | --- | --- | --- |
-| **前端與互動系統** | HTML、CSS、JavaScript；在溪北專案以 Three.js／WebGL 製作 3D 探索介面 | [Xibei Stories](https://github.com/violet720/xibei-stories-) |
-| **需求分析與資訊架構** | 以地方文化資料、教學問題與需求澄清情境設計資料及操作流程 | [Xibei Stories README](https://github.com/violet720/xibei-stories-)、[Requirement Translator](https://github.com/violet720/Requirement-Translator) |
-| **Git 與變更追蹤** | 使用 Git、GitHub、分支、Pull Request 管理修改及整合紀錄 | [Xibei PR #6](https://github.com/violet720/xibei-stories-/pull/6) |
-| **持續整合／部署** | GitHub Actions Ubuntu runner 執行網站建置、測試與資料完整性驗證；GitHub Pages 部署 | [本網站 Hugo workflow](.github/workflows/hugo.yml) |
-| **測試與品質** | Node.js Test Runner、Playwright 瀏覽器測試及測試結果檢查 | [Xibei Stories](https://github.com/violet720/xibei-stories-) |
-| **跨平台工作流程** | macOS Terminal 本機操作 Git／Node.js，GitHub Actions 使用 Ubuntu Linux 執行 CI | [Xibei PR #6](https://github.com/violet720/xibei-stories-/pull/6) |
+| Frontend | HTML、CSS、JavaScript；Three.js／WebGL 互動場景 | [Xibei Stories](https://github.com/violet720/xibei-stories-) |
+| Data Modeling | JSON 資料分離、ID 與資料關聯、內容來源欄位 | [Xibei Stories README](https://github.com/violet720/xibei-stories-) |
+| Version Control | Git branches、Commits、Pull Requests | [PR #6](https://github.com/violet720/xibei-stories-/pull/6) |
+| Testing | Node.js Test Runner、Playwright／Chromium | [Xibei Stories](https://github.com/violet720/xibei-stories-) |
+| CI / Deployment | GitHub Actions（Ubuntu runner）、GitHub Pages | [Portfolio workflow](.github/workflows/hugo.yml) |
+| Local Development | macOS Terminal、Git、Node.js | [Xibei PR #6](https://github.com/violet720/xibei-stories-/pull/6) |
 
-**工程方法：** 定義問題 → 規劃需求與資料 → 實作原型 → 測試與修正 → 透過版本紀錄維護。上述經驗以實際作品與紀錄為依據，不等同於所有工程領域都已達進階熟練程度。
-
-## 04｜資訊安全與資料治理（Information Security & Data Governance）
-
-資訊安全是我在跨領域專案中特別重視的工程實作之一：不只關心功能能否運作，也關注**資訊資產是否完整、修改能否追溯，以及安全警示如何被處理**。
-
-### 4.1 應用程式安全檢查（Application Security）
-
-在 Xibei Stories 導入 **GitHub CodeQL** 進行靜態應用程式安全分析（SAST）。2026 年 12 月 11 日，曾針對測試檔 `tests/source.test.mjs` 的 HTML 正規表示式解析問題（`js/bad-tag-filter`）進行修復：改以 **parse5** 解析 HTML，透過測試與重新掃描驗證警示狀態。
-
-- **處理紀錄：** [Xibei Stories｜PR #2](https://github.com/violet720/xibei-stories-/pull/2)
-- **安全意涵：** 練習辨識靜態分析警示、追查原因、修復與驗證。
-- **解讀邊界：** 該警示位於測試程式，並非已證實正式網站存在可利用的 XSS 漏洞。
-
-### 4.2 SHA-256 資料完整性（Data Integrity）
-
-針對 Xibei Stories 的四份核心 JSON 建立 **SHA-256 雜湊基準值**，利用 Node.js `node:crypto` 計算檔案摘要，在 CI 中重新比對，辨識與預期版本不一致的資料異動。
+### Development Workflow
 
 ```text
-地方文化 JSON 資料
-       │
-       ▼
-SHA-256 訊息摘要
-       │
-       ▼
-與核准基準值比對
-       ├── 一致 → PASS
-       └── 不一致 → FAIL → 檢查變更原因
+Problem / Requirements
+        ↓
+Data & UI Design
+        ↓
+Implementation
+        ↓
+Local Checks / Tests
+        ↓
+Git Commit / Pull Request
+        ↓
+CI → Deployment
 ```
 
-- **資料範圍：** `districts.json`、`attractions.json`、`stories.json`、`district-relations.json`
-- **跨平台驗證：** macOS 本機及 GitHub Actions Ubuntu runner
-- **實作紀錄：** [Xibei Stories｜PR #6](https://github.com/violet720/xibei-stories-/pull/6)
+各專案依規模採用不同流程；上述是目前主要的開發與維護方式。
 
-SHA-256 用來偵測內容與基準值的差異，**不能單獨證明來源真實、阻止惡意修改或取代資料審核**。對文化資訊而言，技術完整性與事實正確性必須分開處理。
+## 03. Security & Data Integrity
 
-### 4.3 其他安全與品質措施
+資安相關實作集中在 [Xibei Stories](https://github.com/violet720/xibei-stories-)。工作內容包括靜態分析、依賴檢查、資料完整性驗證及修補紀錄。
 
-| 項目 | 實作／檢查方向 |
-| --- | --- |
-| **CodeQL** | 靜態程式碼安全掃描、警示修補與紀錄 |
-| **Dependabot** | 協助追蹤依賴套件的安全與更新問題 |
-| **Pull Request / CI** | 建立可追溯的程式與資料變更紀錄 |
-| **前端風險盤點** | 檢視 DOM XSS、第三方 JavaScript、外部連結及 `localStorage` 的安全邊界 |
+### 3.1 CodeQL / SAST
 
-目前仍需持續完善安全測試、第三方資源管理、CSP 與部署前品質閘門；既有措施不代表已完成滲透測試或全面安全驗證。
+2026-12-11，CodeQL 對 `tests/source.test.mjs` 提出 `js/bad-tag-filter` 警示。原測試使用正規表示式解析 HTML，後改用 `parse5` 解析文件節點，並透過測試及重新掃描確認修補結果。
 
-**公共行政 × 資訊管理的連結：** 資安不只涉及技術漏洞，也涉及資訊品質、維護責任、變更審核與風險治理。這正是我希望持續深入的交會領域。
+- **Rule:** `js/bad-tag-filter`
+- **Affected file:** `tests/source.test.mjs`
+- **Fix:** `parse5` HTML parser
+- **Record:** [PR #2](https://github.com/violet720/xibei-stories-/pull/2)
+- **Result:** CodeQL 警示標示為 Fixed
 
-## 05｜個人網站系統架構（Website Architecture）
+這是測試程式的靜態分析警示，不是已確認正式網站存在 XSS 漏洞。
 
-本 repository 使用 **Hugo 靜態網站架構**；不涉及後端 API、使用者登入或資料庫。
+### 3.2 SHA-256 Integrity Verification
+
+對四份 JSON 資料建立 SHA-256 baseline，以 Node.js `node:crypto` 計算檔案摘要，並在 CI 中檢查檔案內容是否符合基準值。
 
 ```text
-內容與樣式
-  ├─ layouts/index.html      網頁結構與履歷內容
-  ├─ assets/css/custom.css   字體、配色、排版、響應式樣式
-  └─ static/                 靜態圖片與資源
-             │
-             ▼
-         Git Push
-             │
-             ▼
-     GitHub Actions (Ubuntu)
-             │
-             ▼
-         Hugo Build
-             │
-             ▼
-        GitHub Pages
-             │
-             ▼
-       Personal Profile
+data/*.json
+    │
+    ▼
+SHA-256 digest ── compare ── security/data-integrity.json
+                        ├── match    → PASS
+                        └── mismatch → FAIL
 ```
 
-### 核心檔案
-
-| 路徑 | 用途 |
+| Component | Role |
 | --- | --- |
-| [`layouts/index.html`](layouts/index.html) | 個人介紹、專案、工作經歷、技能、證書與導覽 |
-| [`assets/css/custom.css`](assets/css/custom.css) | 視覺設計、行距字距、桌面及手機版排版 |
-| [`hugo.toml`](hugo.toml) | 網站基本設定 |
-| [`.github/workflows/hugo.yml`](.github/workflows/hugo.yml) | GitHub Actions 自動建置與部署 |
+| `scripts/hash-data.mjs` | 計算 SHA-256 摘要 |
+| `security/data-integrity.json` | 保存核准基準值 |
+| `scripts/verify-data-integrity.mjs` | 比對摘要與基準值 |
+| GitHub Actions | 在 Ubuntu runner 執行驗證 |
 
-## 06｜設計原則與維護方向（Design & Maintenance）
+驗證資料：`districts.json`、`attractions.json`、`stories.json`、`district-relations.json`。
 
-1. **以內容為核心：** 英文區塊標題搭配自然繁體中文敘述，維持清楚的閱讀層次。
-2. **強調可理解性：** 作品介紹以問題、做法及成果為主，不只堆疊技術名詞。
-3. **持續可追溯：** 重要改動經 Git Commit 留存，功能與安全修補依專案紀錄查證。
-4. **分清實作與成效：** 網站完成、CI 通過與使用者或公共影響是不同層次的證據。
+**Result:** macOS 本機驗證通過；[PR #6](https://github.com/violet720/xibei-stories-/pull/6) 通過 Ubuntu CI 並合併至 `main`。
 
-### 後續優化方向
+SHA-256 比對能檢查資料與基準值是否一致；資料來源查核與基準值變更審查仍須另外執行。
 
-- 為代表作品整理可重現的操作步驟、截圖與測試案例。
-- 擴充 Xibei Stories 的資料關聯檢查、瀏覽器測試與安全控制。
-- 進行使用者測試，將介面設計的假設轉成具體觀察結果。
-- 持續修正個人網站的資訊層次、可用性及跨裝置呈現。
+### 3.3 Security Controls / Follow-ups
 
-## 07｜Learning & Notes
+| Item | Status |
+| --- | --- |
+| CodeQL 靜態安全分析 | 已導入；具修補紀錄 |
+| Dependabot | 已導入依賴檢查 |
+| Git / PR 變更追蹤 | 已使用 |
+| DOM XSS、第三方資源風險盤點 | 初步盤點 |
+| CSP、完整安全測試及部署品質閘門 | 待強化 |
 
-透過 [HackMD｜Learning Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze) 整理 MIS、計算機概論、資料結構、作業系統、系統分析、專案管理及研究／專案筆記。
+## 04. Public Administration × Information Management
 
----
+公共行政背景主要影響的是問題定義與系統需求，而不只是網站題材。
 
-**Public Administration × Information Management**  
-*Still learning. Still building.*
+| Problem | System Response |
+| --- | --- |
+| 地方文化資訊分散 | 以「行政區 → 探索項目 → 故事」設計資訊架構 |
+| 地方資料需要來源與維護紀錄 | 整理 JSON 欄位、來源資訊、變更追蹤及完整性檢查 |
+| 跨角色需求描述不一致 | 在 Requirement Translator 中實作規則分析及澄清問題 |
+| 教學練習缺乏互動 | 以 WordSpark 設計題庫與單字互動流程 |
+
+**設計原則：** 先定義需求，再選擇技術；將可執行的功能與實際使用成效分開檢驗。
+
+## 05. Portfolio Architecture
+
+個人網站使用 Hugo 靜態架構，由 GitHub Actions 建置並部署到 GitHub Pages。
+
+```text
+layouts/index.html ─┐
+assets/css/custom.css ─┼─> Hugo build ─> GitHub Pages
+static/ ─────────────┘         ▲
+                          GitHub Actions
+                           (Ubuntu)
+```
+
+| Path | Purpose |
+| --- | --- |
+| [`layouts/index.html`](layouts/index.html) | 網站頁面與導覽 |
+| [`assets/css/custom.css`](assets/css/custom.css) | 字體、色彩、間距、響應式版面 |
+| [`hugo.toml`](hugo.toml) | Hugo 網站設定 |
+| [`.github/workflows/hugo.yml`](.github/workflows/hugo.yml) | 建置與部署 workflow |
+
+### Deployment
+
+1. 修改網站內容或樣式。
+2. Push 至 `main`。
+3. GitHub Actions 在 Ubuntu runner 執行 Hugo build。
+4. 成功後部署至 GitHub Pages。
+
+## 06. Next Steps
+
+- 增加代表專案的截圖、可重現操作與測試結果。
+- 擴充 JSON 關聯檢查與瀏覽器回歸測試。
+- 持續整理 DOM XSS、第三方依賴與 CSP 等安全議題。
+- 以使用者測試驗證資訊導覽和操作流程。
+
+## 07. Notes
+
+[HackMD｜Learning Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze)：MIS、計算機概論、資料結構、作業系統、系統分析、專案管理與研究筆記。
