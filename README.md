@@ -76,15 +76,13 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 
 ## 04. Project Portfolio｜專案總覽
 
-專案圖片僅在此區呈現，點擊預覽圖可開啟對應網站或原始碼。網站縮圖由外部截圖服務產生，可能因載入或 WebGL 支援而與實際互動畫面不同；實際功能以 Live 版本為準。
-
-| Preview | Project | Scope | Stack / Practice | Links |
-| --- | --- | --- | --- | --- |
-| [<img src="https://image.thum.io/get/width/480/crop/320/https://violet720.github.io/xibei-stories-/" alt="Xibei Stories 網站預覽" width="160">](https://violet720.github.io/xibei-stories-/) | **Xibei Stories**《曾文溪北，沓沓仔行》 | 臺南溪北文化資訊整合；12 個行政區、3D／2D 探索與故事導覽 | JavaScript、Three.js、JSON、Node.js、GitHub Actions、CodeQL | [Live](https://violet720.github.io/xibei-stories-/) / [Source & Docs](https://github.com/violet720/xibei-stories-) |
-| [<img src="https://opengraph.githubassets.com/1/violet720/Requirement-Translator" alt="Requirement Translator 專案預覽" width="160">](https://github.com/violet720/Requirement-Translator) | **Requirement Translator** | 模糊需求辨識、澄清問題與確認流程原型 | JavaScript、Rule-based analysis | [Source](https://github.com/violet720/Requirement-Translator) |
-| [<img src="https://image.thum.io/get/width/480/crop/320/https://violet720.github.io/WordSpark-An-Interactive-Vocabulary-Learning-App/" alt="WordSpark 網站預覽" width="160">](https://violet720.github.io/WordSpark-An-Interactive-Vocabulary-Learning-App/) | **WordSpark** | 英語單字互動練習與題庫 | HTML、CSS、JavaScript | [Live](https://violet720.github.io/WordSpark-An-Interactive-Vocabulary-Learning-App/) |
-| [<img src="https://image.thum.io/get/width/480/crop/320/https://violet720.github.io/violet-mis-lab/" alt="Violet's MIS Lab 網站預覽" width="160">](https://violet720.github.io/violet-mis-lab/) | **Violet's MIS Lab** | MIS、ERP、系統分析與資訊管理知識整理 | Docusaurus、Markdown | [Live](https://violet720.github.io/violet-mis-lab/) |
-| [<img src="https://image.thum.io/get/width/480/crop/320/https://violet720.github.io/Violet-s-Literature/" alt="Violet's Literature 網站預覽" width="160">](https://violet720.github.io/Violet-s-Literature/) | **Violet's Literature**《尚未裝訂。》 | 個人寫作與數位內容展示 | Web UI、內容架構 | [Live](https://violet720.github.io/Violet-s-Literature/) |
+| Project | Scope | Stack / Practice | Links |
+| --- | --- | --- | --- |
+| **Xibei Stories**《曾文溪北，沓沓仔行》 | 臺南溪北文化資訊整合；12 個行政區、3D／2D 探索與故事導覽 | JavaScript、Three.js、JSON、Node.js、GitHub Actions、CodeQL | [Live](https://violet720.github.io/xibei-stories-/) / [Source & Docs](https://github.com/violet720/xibei-stories-) |
+| **Requirement Translator** | 模糊需求辨識、澄清問題與確認流程原型 | JavaScript、Rule-based analysis | [Source](https://github.com/violet720/Requirement-Translator) |
+| **WordSpark** | 英語單字互動練習與題庫 | HTML、CSS、JavaScript | [Live](https://violet720.github.io/WordSpark-An-Interactive-Vocabulary-Learning-App/) |
+| **Violet's MIS Lab** | MIS、ERP、系統分析與資訊管理知識整理 | Docusaurus、Markdown | [Live](https://violet720.github.io/violet-mis-lab/) |
+| **Violet's Literature**《尚未裝訂。》 | 個人寫作與數位內容展示 | Web UI、內容架構 | [Live](https://violet720.github.io/Violet-s-Literature/) |
 
 ## 05. Engineering Practice｜工程實作
 
