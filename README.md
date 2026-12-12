@@ -1,10 +1,22 @@
-# Ying-Siou Hong / Personal Portfolio
+# Ying-Siou Hong｜Personal Portfolio
 
-**Public Administration × Information Management**
+> **Public Administration × Information Management**  
+> **From Real-World Problems to Practical Solutions.**
 
-[Portfolio](https://violet720.github.io/Ying-Siou-Hong-personal-profile/) · [GitHub](https://github.com/violet720) · [Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze)
+**專案定位：** 個人履歷、跨領域作品集與技術實作紀錄  
+**知識領域：** 公共行政、資訊管理、系統分析、資訊安全與資料治理  
+**線上網站：** [Ying-Siou Hong｜Personal Profile](https://violet720.github.io/Ying-Siou-Hong-personal-profile/)  
+**學習筆記：** [HackMD｜Learning Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze)  
+**技術：** HTML5、CSS3、JavaScript、Hugo、GitHub Actions、GitHub Pages
 
-國立東華大學公共行政學系畢業。關注組織流程、地方文化資訊及需求溝通，目前透過自主專案實作資訊系統，主要工作涵蓋需求整理、資料結構、前端介面、測試與版本管理。
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black)
+![Hugo](https://img.shields.io/badge/Hugo-FF4088?logo=hugo&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages)
+
+國立東華大學公共行政學系畢業。關注組織流程、地方文化資訊及需求溝通，透過自主專案實作資訊系統；主要工作包含需求整理、資料結構、前端介面、測試與版本管理。
 
 ## 01. Projects
 
