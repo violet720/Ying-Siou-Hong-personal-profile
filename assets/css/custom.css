@@ -424,6 +424,19 @@ main {
   margin: 0;
 }
 
+/* Clearer hierarchy for skills and work experience headings. */
+#skills h2,
+#experience h2 {
+  font-weight: 700;
+}
+
+.skill-item h3,
+.experience-heading h3 {
+  font-family: "PingFang TC", "Microsoft JhengHei", "Huninn", sans-serif;
+  font-weight: 700;
+  color: var(--text);
+}
+
 .experience-heading span {
   flex-shrink: 0;
   color: var(--accent);
