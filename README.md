@@ -1,15 +1,13 @@
 # Ying-Siou Hong｜Personal Portfolio
 
-> **Public Administration × Information Management**  
-> **From Real-World Problems to Practical Solutions.**
+> **Public Administration Graduate | Information Systems Projects**  
+> From Real-World Problems to Practical Solutions.
 
-**專案定位：** 個人履歷、跨領域作品集與技術實作紀錄  
-**知識領域：** 公共行政、資訊管理、系統分析、資訊安全與資料治理  
+**背景：** 國立東華大學公共行政學系畢業；自學資訊管理相關知識、準備跨考資管研究所  
+**專案定位：** 個人履歷、作品集與技術實作紀錄  
+**實作方向：** 需求分析、前端開發、資料管理、自動化測試、資訊安全  
 **線上網站：** [Ying-Siou Hong｜Personal Profile](https://violet720.github.io/Ying-Siou-Hong-personal-profile/)  
 **學習筆記：** [HackMD｜Learning Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze)  
-**技術：** HTML5、CSS3、JavaScript、Three.js、Hugo、Docusaurus、Node.js、Git、GitHub Actions、GitHub Pages  
-**測試與資安：** Playwright、Node.js Test Runner、CodeQL、Dependabot、SHA-256、parse5
-
 **Web Development**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
@@ -17,25 +15,19 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black)
 ![Three.js](https://img.shields.io/badge/Three.js-WebGL-222222?logo=threedotjs)
 ![Hugo](https://img.shields.io/badge/Hugo-FF4088?logo=hugo&logoColor=white)
-![Docusaurus](https://img.shields.io/badge/Docusaurus-3ECC5F?logo=docusaurus&logoColor=white)
 
 **Development & CI/CD**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=githubpages)
 
 **Testing & Security**
 
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
-![Node.js Test Runner](https://img.shields.io/badge/Node.js_Test_Runner-3C873A?logo=nodedotjs&logoColor=white)
 ![CodeQL](https://img.shields.io/badge/CodeQL-Static_Analysis-0969DA?logo=github&logoColor=white)
-![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?logo=dependabot&logoColor=white)
-![SHA--256](https://img.shields.io/badge/SHA--256-Data_Integrity-6750A4)
-![parse5](https://img.shields.io/badge/parse5-HTML_Parser-555555)
 
-國立東華大學公共行政學系畢業。關注組織流程、地方文化資訊及需求溝通，透過自主專案實作資訊系統；主要工作包含需求整理、資料結構、前端介面、測試與版本管理。
+公共行政系畢業，現階段自學程式與資訊管理相關課題，並準備跨考資管研究所。已完成多個自主網站與工具原型，工作範圍包含需求整理、JSON 資料結構、前端介面、測試與版本管理。
 
 ## 01. Projects
 
@@ -130,9 +122,9 @@ SHA-256 比對能檢查資料與基準值是否一致；資料來源查核與基
 | DOM XSS、第三方資源風險盤點 | 初步盤點 |
 | CSP、完整安全測試及部署品質閘門 | 待強化 |
 
-## 04. Public Administration × Information Management
+## 04. From Public Administration to Systems Practice
 
-公共行政背景主要影響的是問題定義與系統需求，而不只是網站題材。
+以下整理公共行政背景如何影響各專案的問題定義。資訊系統與工程部分是目前透過自主專案累積的實作經驗，不代表已取得資訊管理學位。
 
 | Problem | System Response |
 | --- | --- |
