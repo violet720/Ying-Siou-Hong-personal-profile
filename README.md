@@ -26,11 +26,13 @@ https://violet720.github.io/Ying-Siou-Hong-personal-profile/
 - **Hugo** — 靜態網站產生與內容管理
 - **GitHub** — 儲存與管理網站原始碼
 - **GitHub Actions** — 自動建置與部署 Hugo 網站
+- **Linux（Ubuntu CI 基礎應用）** — 在溪北專案透過 GitHub Actions Ubuntu Runner 執行 Node.js、SHA-256 資料完整性驗證與自動化測試（非 Linux 系統管理）
+- **macOS Terminal / Git / Node.js** — 本機命令列開發、版本控制及資料完整性檢查
 - **GitHub Pages** — 公開網站並提供線上瀏覽
 
 ## Recent Progress｜近期開發與學習（2026.12）
 
-- **Xibei Stories｜《曾文溪北，沓沓仔行》**：建立涵蓋 12 個行政區、37 個探索項目與 13 篇完整地方故事的互動式文化資訊系統，包含 Three.js 3D 微縮島嶼、2D 導覽、收藏功能，以及「🎡 溪北去哪玩？」12 區等機率轉盤。以公共行政議題與資訊管理方法交叉思考地方發展、資訊品質和使用者探索體驗。
+- **Xibei Stories｜《曾文溪北，沓沓仔行》**：建立涵蓋 12 個行政區、37 個探索項目與 13 篇完整地方故事的互動式文化資訊系統，包含 Three.js 3D 微縮島嶼、2D 導覽、收藏功能，以及「🎡 溪北去哪玩？」12 區等機率轉盤。以公共行政議題與資訊管理方法交叉思考地方發展、資訊品質和使用者探索體驗。 已使用 macOS Terminal 執行四份 JSON 的 SHA-256 完整性驗證，並在 Ubuntu Linux CI 中完成自動化驗證（[PR #6](https://github.com/violet720/xibei-stories-/pull/6)）。
 - **Violet's MIS Lab**：使用 Docusaurus 建立可持續擴充的 MIS 知識庫，整理資訊系統、系統開發、ERP、資訊安全與管理實務等主題。
 - **Requirement Translator**：發展需求澄清輔助工具雛型，從模糊需求辨識、規則式分析與澄清問題切入，關注跨角色溝通及人工作業確認。
 - **Learning & Development**：持續學習 MIS、計算機概論、需求工程與系統設計；透過 AI 輔助程式實作與除錯，練習將自身的需求定義與內容規劃轉化為可操作的產品。
