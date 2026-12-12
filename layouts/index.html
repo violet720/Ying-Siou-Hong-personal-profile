@@ -7,8 +7,8 @@
 
   <title>Ying-Siou Hong</title>
 
- {{ $style := resources.Get "css/custom.css" }}
-<link rel="stylesheet" href="{{ $style.Permalink }}">
+ {{ $style := resources.Get "css/custom.css" | fingerprint "sha256" }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
 </head>
 
 <body>
