@@ -9,6 +9,20 @@
 
  {{ $style := resources.Get "css/custom.css" | fingerprint "sha256" }}
 <link rel="stylesheet" href="{{ $style.RelPermalink }}">
+<!-- Critical project-tag styles: remain visible even when an older stylesheet is cached. -->
+<style>
+  #projects .project-tech { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:4px 0 20px; }
+  #projects .project-tech .project-tech-tag {
+    display:inline-flex; align-items:center; border:1.5px solid #9c83ad;
+    border-radius:999px; background:#faf8fc; color:#5e476e;
+    padding:5px 12px; font-size:12px; font-weight:500;
+    line-height:1.5; white-space:nowrap;
+  }
+  @media (max-width:600px) {
+    #projects .project-tech { gap:7px; }
+    #projects .project-tech .project-tech-tag { padding:4px 10px; font-size:11px; }
+  }
+</style>
 </head>
 
 <body>
