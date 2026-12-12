@@ -1,11 +1,11 @@
 # Ying-Siou Hong｜Personal Portfolio
 
-> **Public Administration Graduate | Information Systems Projects**  
+> **Public Administration | Information Engineering & Management**  
 > From Real-World Problems to Practical Solutions.
 
-**背景：** 國立東華大學公共行政學系畢業；自學資訊管理相關知識、準備跨考資管研究所  
+**背景：** 國立東華大學公共行政學系畢業；持續學習資訊工程與資訊管理  
 **專案定位：** 個人履歷、作品集與技術實作紀錄  
-**實作方向：** 需求分析、前端開發、資料管理、自動化測試、資訊安全  
+**實作方向：** 需求分析、系統與流程規劃、前端開發、資料管理、自動化測試、資訊安全  
 **線上網站：** [Ying-Siou Hong｜Personal Profile](https://violet720.github.io/Ying-Siou-Hong-personal-profile/)  
 **學習筆記：** [HackMD｜Learning Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze)  
 **Web Development**
@@ -27,7 +27,7 @@
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
 ![CodeQL](https://img.shields.io/badge/CodeQL-Static_Analysis-0969DA?logo=github&logoColor=white)
 
-公共行政系畢業，現階段自學程式與資訊管理相關課題，並準備跨考資管研究所。已完成多個自主網站與工具原型，工作範圍包含需求整理、JSON 資料結構、前端介面、測試與版本管理。
+畢業於國立東華大學公共行政學系，目前持續學習資訊工程與資訊管理。透過自主網站及工具原型實作需求分析、流程與資料規劃、前端開發、測試及版本管理。
 
 ## 01. Projects
 
@@ -124,7 +124,7 @@ SHA-256 比對能檢查資料與基準值是否一致；資料來源查核與基
 
 ## 04. From Public Administration to Systems Practice
 
-以下整理公共行政背景如何影響各專案的問題定義。資訊系統與工程部分是目前透過自主專案累積的實作經驗，不代表已取得資訊管理學位。
+以下整理公共行政背景如何影響各專案的問題定義，以及如何透過資訊工程與管理方法落實需求、資料與系統設計。相關技術實作與驗證紀錄詳見各專案。
 
 | Problem | System Response |
 | --- | --- |
