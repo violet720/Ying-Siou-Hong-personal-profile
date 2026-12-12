@@ -347,7 +347,10 @@ main {
   .ending {
     min-height: 52vh;
   }
-  .about-content {
+}
+
+/* Shared layout rules must apply at every viewport width. */
+.about-content {
   display: grid;
   grid-template-columns: 1.4fr 0.6fr;
   gap: 50px;
@@ -454,7 +457,6 @@ main {
     flex-direction: column;
     gap: 4px;
   }
-}
 }
 
 /* Reading comfort refinements: rhythm, spacing and legibility. */
