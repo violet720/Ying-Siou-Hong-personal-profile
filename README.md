@@ -29,6 +29,59 @@
 
 畢業於國立東華大學公共行政學系，目前持續學習資訊工程與資訊管理。透過自主網站及工具原型實作需求分析、流程與資料規劃、前端開發、測試及版本管理。
 
+## Website
+
+- **Live Site:** [Ying-Siou Hong｜Personal Profile](https://violet720.github.io/Ying-Siou-Hong-personal-profile/)
+- **Repository:** [GitHub Source](https://github.com/violet720/Ying-Siou-Hong-personal-profile)
+- **Notes:** [HackMD｜Learning Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze)
+
+## Project Overview
+
+本專案以 Hugo 建立單頁式個人履歷網站，使用自訂 HTML、CSS 呈現學術背景、工作經歷、技術實作與自主作品，並透過 GitHub Actions 自動建置及部署至 GitHub Pages。
+
+本網站是作品集入口；Three.js、Playwright、CodeQL、SHA-256 等技術主要應用於其他自主專案，其實作方式與紀錄列於下方的 Engineering Practice 及 Security & Data Integrity。
+
+## Main Features
+
+### 1. Personal Profile
+
+- 首頁呈現姓名、照片、個人簡介與專業方向。
+- About Me 說明公共行政背景，以及目前的資訊工程與管理學習、實作經驗。
+- 導覽列提供區塊錨點與外部 HackMD 筆記連結。
+
+### 2. Skills & Tools
+
+- 依開發環境、Web Development、測試工具及資料完整性／資安檢查分類。
+- 區分 macOS 本機開發與 Ubuntu runner 的 CI 工作環境。
+
+### 3. Project Portfolio
+
+- 列出五項自主專案，提供網站或 GitHub 原始碼連結。
+- 展示各專案的用途、功能及實作技術。
+
+### 4. Experience & Certifications
+
+- 整理行政工讀、課程助教、英語教學及籃球裁判經歷。
+- 收錄 British Council B1 英語能力證明及學術倫理研習紀錄。
+
+### 5. Automated Deployment
+
+- Push 至 `main` 後觸發 GitHub Actions。
+- 在 Ubuntu runner 使用 Hugo Extended 建置並啟用 `--minify`。
+- 成功建置後部署至 GitHub Pages。
+
+## Technologies Used
+
+以下為**本網站**使用的技術；跨專案使用的測試、安全與資料處理工具另見後續章節。
+
+| Technology | Usage |
+| --- | --- |
+| Hugo Extended | 靜態網頁建置 |
+| HTML5 / CSS3 | 頁面內容、字體與響應式排版 |
+| Git / GitHub | 原始碼及變更管理 |
+| GitHub Actions | 在 Ubuntu runner 執行建置與部署 |
+| GitHub Pages | 網站託管 |
+
 ## 01. Projects
 
 | Project | Scope | Stack / Practice | Links |
