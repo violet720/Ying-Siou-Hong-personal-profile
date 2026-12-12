@@ -82,37 +82,6 @@
 | GitHub Actions | 在 Ubuntu runner 執行建置與部署 |
 | GitHub Pages | 網站託管 |
 
-## Website
-
-- **Live Site:** https://violet720.github.io/Ying-Siou-Hong-personal-profile/
-- **Notes:** https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze
-
-## Project Overview
-
-本專案為 Hugo 靜態個人網站，集中展示個人背景、技術工具、專案、工作經歷與證書。版面以 HTML、CSS 客製化，使用 GitHub Actions 建置並部署至 GitHub Pages。
-
-## Main Features
-
-### 1. Personal Profile
-- 首頁呈現個人簡介、照片及專業方向。
-- About Me 說明公共行政背景，以及資訊工程與管理的自主學習與實作。
-
-### 2. Skills & Tools
-- 分類展示作業環境、網頁開發、測試工具與資料完整性檢查。
-- 技術細節與驗證紀錄另見下方 Engineering Practice、Security & Data Integrity。
-
-### 3. Projects
-- 集中展示五個自主專案，提供線上網站或原始碼連結。
-- 專案範圍涵蓋地方文化資訊、英語教學、需求澄清、知識管理及個人寫作。
-
-### 4. Experience & Certifications
-- 展示行政、教學、課程助教及籃球裁判經歷。
-- 列出 British Council B1 英語證書與研究倫理相關研習。
-
-### 5. Navigation & Deployment
-- 頁面內導覽連結至 About、Skills、Projects、Experience、Contact；Notes 開啟 HackMD。
-- Push 至 `main` 後，由 GitHub Actions 執行 Hugo 建置並部署至 GitHub Pages。
-
 ## 01. Projects
 
 | Project | Scope | Stack / Practice | Links |
