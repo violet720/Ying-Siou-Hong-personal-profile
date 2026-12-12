@@ -27,50 +27,48 @@
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
 ![CodeQL](https://img.shields.io/badge/CodeQL-Static_Analysis-0969DA?logo=github&logoColor=white)
 
-畢業於國立東華大學公共行政學系，目前持續學習資訊工程與資訊管理。透過自主網站及工具原型實作需求分析、流程與資料規劃、前端開發、測試及版本管理。
-
-## Website
+## Website｜網站連結
 
 - **Live Site:** [Ying-Siou Hong｜Personal Profile](https://violet720.github.io/Ying-Siou-Hong-personal-profile/)
 - **Repository:** [GitHub Source](https://github.com/violet720/Ying-Siou-Hong-personal-profile)
 - **Notes:** [HackMD｜Learning Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze)
 
-## Project Overview
+## Project Overview｜網站概述
 
-本專案以 Hugo 建立單頁式個人履歷網站，使用自訂 HTML、CSS 呈現學術背景、工作經歷、技術實作與自主作品，並透過 GitHub Actions 自動建置及部署至 GitHub Pages。
+本 repository 為 Hugo 單頁式個人網站。頁面由自訂 HTML、CSS 組成，集中顯示個人資料、專案、經歷與證書。Push 至 `main` 後由 GitHub Actions 建置並部署至 GitHub Pages。
 
-本網站是作品集入口；Three.js、Playwright、CodeQL、SHA-256 等技術主要應用於其他自主專案，其實作方式與紀錄列於下方的 Engineering Practice 及 Security & Data Integrity。
+Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，不屬於本網站的執行依賴；對應原始碼與 PR 見後續章節。
 
-## Main Features
+## Main Features｜主要功能
 
-### 1. Personal Profile
+### 1. Personal Profile｜個人資料
 
 - 首頁呈現姓名、照片、個人簡介與專業方向。
 - About Me 說明公共行政背景，以及目前的資訊工程與管理學習、實作經驗。
 - 導覽列提供區塊錨點與外部 HackMD 筆記連結。
 
-### 2. Skills & Tools
+### 2. Skills & Tools｜技術與工具
 
 - 依開發環境、Web Development、測試工具及資料完整性／資安檢查分類。
 - 區分 macOS 本機開發與 Ubuntu runner 的 CI 工作環境。
 
-### 3. Project Portfolio
+### 3. Project Portfolio｜作品集
 
 - 列出五項自主專案，提供網站或 GitHub 原始碼連結。
 - 展示各專案的用途、功能及實作技術。
 
-### 4. Experience & Certifications
+### 4. Experience & Certifications｜經歷與證書
 
 - 整理行政工讀、課程助教、英語教學及籃球裁判經歷。
 - 收錄 British Council B1 英語能力證明及學術倫理研習紀錄。
 
-### 5. Automated Deployment
+### 5. Automated Deployment｜自動部署
 
 - Push 至 `main` 後觸發 GitHub Actions。
 - 在 Ubuntu runner 使用 Hugo Extended 建置並啟用 `--minify`。
 - 成功建置後部署至 GitHub Pages。
 
-## Technologies Used
+## Tech Stack｜技術架構
 
 以下為**本網站**使用的技術；跨專案使用的測試、安全與資料處理工具另見後續章節。
 
@@ -82,7 +80,7 @@
 | GitHub Actions | 在 Ubuntu runner 執行建置與部署 |
 | GitHub Pages | 網站託管 |
 
-## 01. Projects
+## 01. Projects｜專案清單
 
 | Project | Scope | Stack / Practice | Links |
 | --- | --- | --- | --- |
@@ -92,9 +90,9 @@
 | **Violet's MIS Lab** | MIS、ERP、系統分析與資訊管理知識整理 | Docusaurus、Markdown | [Live](https://violet720.github.io/violet-mis-lab/) |
 | **Violet's Literature**《尚未裝訂。》 | 個人寫作與數位內容展示 | Web UI、內容架構 | [Live](https://violet720.github.io/Violet-s-Literature/) |
 
-## 02. Engineering Practice
+## 02. Engineering Practice｜工程實作
 
-以下列出已在專案中使用的工具與流程。具體實作請以原始碼、PR 與測試紀錄為準。
+以下列出跨專案使用的工具與流程，並附原始碼或 PR 紀錄。
 
 | Area | Implementation | Reference |
 | --- | --- | --- |
@@ -105,7 +103,7 @@
 | CI / Deployment | GitHub Actions（Ubuntu runner）、GitHub Pages | [Portfolio workflow](.github/workflows/hugo.yml) |
 | Local Development | macOS Terminal、Git、Node.js | [Xibei PR #6](https://github.com/violet720/xibei-stories-/pull/6) |
 
-### Development Workflow
+### Development Workflow｜開發流程
 
 ```text
 Problem / Requirements
@@ -121,13 +119,13 @@ Git Commit / Pull Request
 CI → Deployment
 ```
 
-各專案依規模採用不同流程；上述是目前主要的開發與維護方式。
+各專案依需求調整流程；並非所有專案都配置 CI。
 
-## 03. Security & Data Integrity
+## 03. Security & Data Integrity｜資訊安全與資料完整性
 
-資安相關實作集中在 [Xibei Stories](https://github.com/violet720/xibei-stories-)。工作內容包括靜態分析、依賴檢查、資料完整性驗證及修補紀錄。
+[Xibei Stories](https://github.com/violet720/xibei-stories-) 已配置 CodeQL、依賴檢查、SHA-256 基準比對與修補紀錄。
 
-### 3.1 CodeQL / SAST
+### 3.1 CodeQL / SAST｜靜態安全分析
 
 2026-12-11，CodeQL 對 `tests/source.test.mjs` 提出 `js/bad-tag-filter` 警示。原測試使用正規表示式解析 HTML，後改用 `parse5` 解析文件節點，並透過測試及重新掃描確認修補結果。
 
@@ -139,7 +137,7 @@ CI → Deployment
 
 這是測試程式的靜態分析警示，不是已確認正式網站存在 XSS 漏洞。
 
-### 3.2 SHA-256 Integrity Verification
+### 3.2 SHA-256 Integrity Verification｜資料完整性驗證
 
 對四份 JSON 資料建立 SHA-256 baseline，以 Node.js `node:crypto` 計算檔案摘要，並在 CI 中檢查檔案內容是否符合基準值。
 
@@ -165,7 +163,7 @@ SHA-256 digest ── compare ── security/data-integrity.json
 
 SHA-256 比對能檢查資料與基準值是否一致；資料來源查核與基準值變更審查仍須另外執行。
 
-### 3.3 Security Controls / Follow-ups
+### 3.3 Security Controls｜安全措施與待辦
 
 | Item | Status |
 | --- | --- |
@@ -175,9 +173,9 @@ SHA-256 比對能檢查資料與基準值是否一致；資料來源查核與基
 | DOM XSS、第三方資源風險盤點 | 初步盤點 |
 | CSP、完整安全測試及部署品質閘門 | 待強化 |
 
-## 04. From Public Administration to Systems Practice
+## 04. Public Administration × Systems Practice｜跨領域實作
 
-以下整理公共行政背景如何影響各專案的問題定義，以及如何透過資訊工程與管理方法落實需求、資料與系統設計。相關技術實作與驗證紀錄詳見各專案。
+公共行政背景用於定義問題、辨識利害關係人與規劃流程；系統設計與驗證則依各專案的程式碼及測試紀錄說明。
 
 | Problem | System Response |
 | --- | --- |
@@ -188,7 +186,7 @@ SHA-256 比對能檢查資料與基準值是否一致；資料來源查核與基
 
 **設計原則：** 先定義需求，再選擇技術；將可執行的功能與實際使用成效分開檢驗。
 
-## 05. Portfolio Architecture
+## 05. Portfolio Architecture｜網站架構
 
 個人網站使用 Hugo 靜態架構，由 GitHub Actions 建置並部署到 GitHub Pages。
 
@@ -207,20 +205,20 @@ static/ ─────────────┘         ▲
 | [`hugo.toml`](hugo.toml) | Hugo 網站設定 |
 | [`.github/workflows/hugo.yml`](.github/workflows/hugo.yml) | 建置與部署 workflow |
 
-### Deployment
+### Deployment｜部署流程
 
 1. 修改網站內容或樣式。
 2. Push 至 `main`。
 3. GitHub Actions 在 Ubuntu runner 執行 Hugo build。
 4. 成功後部署至 GitHub Pages。
 
-## 06. Next Steps
+## 06. Roadmap｜後續開發
 
 - 增加代表專案的截圖、可重現操作與測試結果。
 - 擴充 JSON 關聯檢查與瀏覽器回歸測試。
 - 持續整理 DOM XSS、第三方依賴與 CSP 等安全議題。
 - 以使用者測試驗證資訊導覽和操作流程。
 
-## 07. Notes
+## 07. Notes｜學習紀錄
 
 [HackMD｜Learning Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze)：MIS、計算機概論、資料結構、作業系統、系統分析、專案管理與研究筆記。
