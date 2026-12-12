@@ -658,3 +658,28 @@ nav a {
     padding: 56px 0;
   }
 }
+
+/* Technologies used by each portfolio project: restrained, readable tags. */
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: -1px 0 17px;
+}
+.project-tech-tag {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #d8cfde;
+  color: #655570;
+  background: #eee9f0;
+  border-radius: 5px;
+  padding: 4px 9px;
+  font-size: 11px;
+  line-height: 1.5;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+@media (max-width: 600px) {
+  .project-tech { gap: 6px; margin-bottom: 15px; }
+  .project-tech-tag { font-size: 10.5px; padding: 4px 8px; }
+}
