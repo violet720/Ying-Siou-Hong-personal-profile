@@ -1,15 +1,14 @@
-name: Check Astro migration
+name: Check Astro build
+
 on:
-  push:
-    branches: ['feat/astro-portfolio']
   pull_request:
-    paths:
-      - 'src/**'
-      - 'astro.config.mjs'
-      - 'package.json'
-      - '.github/workflows/astro-check.yml'
+  push:
+    branches:
+      - feat/astro-portfolio
+
 permissions:
   contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
