@@ -4,19 +4,19 @@
 > From Real-World Problems to Practical Solutions.
 
 **背景：** 國立東華大學公共行政學系畢業；持續學習資訊工程與資訊管理  
-**專案定位：** 個人履歷、作品集與技術實作紀錄  
+**專案定位：** Astro 個人履歷、作品集與技術實作紀錄  
 **實作方向：** 需求分析、系統與流程規劃、前端開發、資料管理、自動化測試、資訊安全  
 **線上網站：** [Ying-Siou Hong｜Personal Profile](https://violet720.github.io/Ying-Siou-Hong-personal-profile/)  
 **GitHub：** [@violet720](https://github.com/violet720)  
 **LinkedIn：** [Ying-Siou Hong](https://www.linkedin.com/in/ying-siou-hong-1b972844b/)  
 **學習筆記：** [HackMD｜Learning Notes](https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze)  
-**Web Development**
+**Web Development**（本網站使用 Astro；Three.js 為其他作品的技術）
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=black)
 ![Three.js](https://img.shields.io/badge/Three.js-WebGL-222222?logo=threedotjs)
-![Hugo](https://img.shields.io/badge/Hugo-FF4088?logo=hugo&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white)
 
 **Development & CI/CD**
 
@@ -31,7 +31,7 @@
 
 ## 01. Project Overview｜專案概述
 
-本 repository 為 Hugo 單頁式個人網站。頁面由自訂 HTML、CSS 組成，集中顯示個人資料、專案、經歷與證書。Push 至 `main` 後由 GitHub Actions 建置並部署至 GitHub Pages。
+本 repository 目前使用 **Astro 5** 建置靜態個人作品集，整合個人資料、專案、經歷與證書。首頁採 Astro 頁面模板，專案卡牌以可重複使用的元件呈現，資料獨立存放。Push 至 `main` 後由 GitHub Actions 使用 Node.js 22 建置並部署至 GitHub Pages。
 
 Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，不屬於本網站的執行依賴；對應原始碼與 PR 見後續章節。
 
@@ -51,7 +51,8 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 ### 3. Project Portfolio｜作品集
 
 - 列出五項自主專案，提供網站或 GitHub 原始碼連結。
-- 展示各專案的用途、功能及實作技術。
+- 使用 `ProjectCard.astro` 呈現專案的用途、技術標籤與連結，專案資料集中於 `src/data/projects.js`。
+- 五張卡牌新增 CSS 圖像式封面、懸停效果與響應式排版。
 
 ### 4. Experience & Certifications｜經歷與證書
 
@@ -61,7 +62,7 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 ### 5. Automated Deployment｜自動部署
 
 - Push 至 `main` 後觸發 GitHub Actions。
-- 在 Ubuntu runner 使用 Hugo Extended 建置並啟用 `--minify`。
+- 在 Ubuntu runner 使用 Node.js 22 安裝 Astro 依賴，執行 `npm run build`，產出 `dist/` 靜態網站。
 - 成功建置後部署至 GitHub Pages。
 
 ## 03. Tech Stack｜技術架構
@@ -70,11 +71,22 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 
 | Technology | Usage |
 | --- | --- |
-| Hugo Extended | 靜態網頁建置 |
-| HTML5 / CSS3 | 頁面內容、字體與響應式排版 |
+| Astro 5 | 靜態網站建置、頁面與卡牌元件化 |
+| JavaScript | 專案資料管理（`src/data/projects.js`） |
+| HTML5 / CSS3 | 頁面內容、CSS 圖像式封面與響應式排版 |
+| Node.js 22 | Astro 建置與 GitHub Actions 執行環境 |
 | Git / GitHub | 原始碼及變更管理 |
 | GitHub Actions | 在 Ubuntu runner 執行建置與部署 |
 | GitHub Pages | 網站託管 |
+
+### Astro Migration & Visual Refresh｜框架遷移與視覺改版
+
+- **框架重構：** Hugo → Astro 5。首頁使用 `src/pages/index.astro`，卡牌使用 `ProjectCard.astro`。
+- **資料與介面分離：** 五個作品的名稱、介紹、技術標籤與連結集中於 `src/data/projects.js`。
+- **視覺設計：** 重新調整 Hero 標題、首頁操作入口及照片外框，並使用 CSS 為五個專案繪製不同色系封面。
+- **持續部署：** Node.js 22、GitHub Actions、Astro 靜態建置與 GitHub Pages；已設定專案子路徑。
+- **變更紀錄：** [Astro 重構 PR #1](../../pull/1) · [視覺改版 PR #2](../../pull/2)。
+- **驗證範圍：** GitHub Actions 建置與部署成功；不同裝置的畫面與互動仍需持續檢查。
 
 ## 04. Project Portfolio｜專案總覽
 
@@ -180,28 +192,35 @@ SHA-256 僅用於比對檔案內容，不驗證資料真實性或更新者身分
 
 ### Portfolio Architecture｜網站架構
 
-個人網站使用 Hugo 靜態架構，由 GitHub Actions 建置並部署到 GitHub Pages。
+個人網站使用 **Astro 5** 靜態架構：`index.astro` 定義首頁與內容區塊、`ProjectCard.astro` 定義可重複使用的卡牌；專案資料由 JavaScript 檔案集中管理。GitHub Actions 建置後部署到 GitHub Pages。
 
 ```text
-layouts/index.html ─┐
-assets/css/custom.css ─┼─> Hugo build ─> GitHub Pages
-static/ ─────────────┘         ▲
-                          GitHub Actions
-                           (Ubuntu)
+src/pages/index.astro ─────────┐
+src/components/ProjectCard.astro ─┤
+src/data/projects.js ──────────┤──> Astro build (npm run build)
+src/styles/global.css ────────┤                │
+public/images/profile.jpg ────┘                ▼
+                                        dist/ → GitHub Pages
+                                               ▲
+                                        GitHub Actions
+                                        (Node.js 22)
 ```
 
 | Path | Purpose |
 | --- | --- |
-| [`layouts/index.html`](layouts/index.html) | 網站頁面與導覽 |
-| [`assets/css/custom.css`](assets/css/custom.css) | 字體、色彩、間距、響應式版面 |
-| [`hugo.toml`](hugo.toml) | Hugo 網站設定 |
-| [`.github/workflows/hugo.yml`](.github/workflows/hugo.yml) | 建置與部署 workflow |
+| [`src/pages/index.astro`](src/pages/index.astro) | 首頁、導覽與內容區塊 |
+| [`src/components/ProjectCard.astro`](src/components/ProjectCard.astro) | 可重複使用的專案卡牌 |
+| [`src/data/projects.js`](src/data/projects.js) | 五項專案介紹、技術標籤與連結 |
+| [`src/styles/global.css`](src/styles/global.css) | 色彩、排版、卡牌封面與響應式樣式 |
+| [`astro.config.mjs`](astro.config.mjs) | GitHub Pages 子路徑與靜態輸出設定 |
+| [`package.json`](package.json) | Astro 依賴與建置指令 |
+| [`.github/workflows/hugo.yml`](.github/workflows/hugo.yml) | Astro 建置與部署流程（沿用舊檔名） |
 
 ### Deployment｜部署流程
 
 1. 修改網站內容或樣式。
 2. Push 至 `main`。
-3. GitHub Actions 在 Ubuntu runner 執行 Hugo build。
+3. GitHub Actions 在 Ubuntu runner 安裝 Node.js 22 依賴、複製個人照片，並執行 `npm run build`。
 4. 成功後部署至 GitHub Pages。
 
 ## 08. Continuous Improvement｜持續優化
@@ -210,8 +229,8 @@ static/ ─────────────┘         ▲
 
 | Scope | Item | Status | Next Action |
 | --- | --- | --- | --- |
-| Personal Portfolio | GitHub Actions 自動建置與 Pages 部署 | 已實作 | 檢查建置結果及網站連結是否正常 |
-| Personal Portfolio | 響應式排版、中文行距與字距 | 已調整 | 於桌面與手機實際檢查可讀性、版面溢出 |
+| Personal Portfolio | Astro 5 重構、GitHub Actions 自動建置與 Pages 部署 | 已實作 | 檢查網站連結、CSS 與照片是否正常 |
+| Personal Portfolio | 首頁 Hero、五張卡牌封面、響應式排版 | 已調整 | 於桌面與手機實際檢查可讀性、版面溢出 |
 | Personal Portfolio | README 技術與專案資訊 | 持續維護 | 隨功能變更更新文件及對應證據連結 |
 | Project Portfolio | 代表作品展示 | 待補強 | 加入截圖、操作流程與可重現的測試方式 |
 | Xibei Stories | JSON SHA-256 基準比對及 Ubuntu CI | 已實作 | 補充資料異動的負向測試與基準值審查流程 |
