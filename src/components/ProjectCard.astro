@@ -3,11 +3,6 @@ const { project } = Astro.props;
 ---
 <a class="project-card" href={project.url} target="_blank" rel="noopener noreferrer">
   <span class="project-number">{project.number}</span>
-  <div class="project-art" aria-hidden="true">
-    <span class="project-art-grid"></span>
-    <span class="project-art-text">{project.title === 'Violet\'s Literature' ? 'V.' : project.title === 'WordSpark' ? 'Aa' : project.title === 'Xibei Stories' ? '溪北' : project.title === 'Violet\'s MIS Lab' ? 'MIS' : 'R→T'}</span>
-    <span class="project-art-index">{project.number.slice(0,2)} / 05</span>
-  </div>
   <h3>{project.title}</h3>
   <div class="project-tech" aria-label={project.title + ' 使用技術'}>
     {project.tech.map((item) => <span class="project-tech-tag">{item}</span>)}
