@@ -1,0 +1,2 @@
+# Keep Astro components recognized as Astro in GitHub Linguist.
+*.astro linguist-language=Astro
