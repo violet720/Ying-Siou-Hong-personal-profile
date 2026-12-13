@@ -34,7 +34,7 @@ import { projects } from '../data/projects';
 
   <div class="hero-copy">
 
-    <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> PERSONAL PROFILE / PORTFOLIO <span class="eyebrow-year">2026</span></p>
+    <p class="eyebrow">PERSONAL PROFILE / PORTFOLIO</p>
 
     <h1>
       Hi, I'm<br>
@@ -42,14 +42,9 @@ import { projects } from '../data/projects';
     </h1>
 
   <p class="hero-text">
-  Public Administration <span class="hero-cross">×</span> Information Management.<br>
+  Public Administration × Information Management.<br>
   Turning real-world observations into practical digital solutions.
  </p>
- <div class="hero-actions">
-   <a class="primary-action" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a>
-   <a class="secondary-action" href="#about">About me <span aria-hidden="true">↓</span></a>
- </div>
- <div class="hero-footnote"><span class="availability-dot" aria-hidden="true"></span> Based in Tainan, Taiwan <span class="hero-footnote-divider">/</span> Learning, building & refining.</div>
 
     <a href="#about" class="scroll-hint">
       ↓ Scroll to explore
@@ -96,7 +91,7 @@ import { projects } from '../data/projects';
     </div>
     <div class="skill-item">
       <h3>Web Development</h3>
-      <p>HTML · CSS · JavaScript · Three.js · Astro</p>
+      <p>HTML · CSS · JavaScript · Three.js · Hugo</p>
     </div>
     <div class="skill-item">
       <h3>Development &amp; Testing Tools</h3>
@@ -115,14 +110,8 @@ import { projects } from '../data/projects';
 
   <h2>Projects</h2>
 
-  <div class="projects-content">
-    <div class="projects-intro">
-      <p class="projects-overline">SELECTED WORK / 01—05</p>
-      <p>從教學現場、地方文化到需求工程，將觀察轉化為可以操作、測試與持續改善的數位作品。</p>
-    </div>
-    <div class="project-grid">
+  <div class="project-grid">
     {projects.map((project) => <ProjectCard project={project} />)}
-    </div>
   </div>
 
 </section>
