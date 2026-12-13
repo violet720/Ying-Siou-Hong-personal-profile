@@ -1,0 +1,24 @@
+name: Check Astro migration
+on:
+  push:
+    branches: ['feat/astro-portfolio']
+  pull_request:
+    paths:
+      - 'src/**'
+      - 'astro.config.mjs'
+      - 'package.json'
+      - '.github/workflows/astro-check.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: Copy original profile picture
+        run: mkdir -p public/images && cp static/images/profile.jpg public/images/profile.jpg
+      - run: npm run build
