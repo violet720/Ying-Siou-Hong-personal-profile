@@ -1,0 +1,231 @@
+---
+import '../styles/global.css';
+import ProjectCard from '../components/ProjectCard.astro';
+import { projects } from '../data/projects';
+---
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ying-Siou Hong</title>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a href={import.meta.env.BASE_URL} class="logo">Ying-Siou Hong</a>
+
+    <nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze" target="_blank" rel="noopener noreferrer">Notes ↗</a>
+  <a href="#contact">Contact</a>
+</nav>
+  </header>
+
+  <main>
+
+<section class="hero">
+
+  <div class="hero-copy">
+
+    <p class="eyebrow">PERSONAL PROFILE / PORTFOLIO</p>
+
+    <h1>
+      Hi, I'm<br>
+      Ying-Siou Hong.
+    </h1>
+
+  <p class="hero-text">
+  Public Administration × Information Management.<br>
+  Turning real-world observations into practical digital solutions.
+ </p>
+
+    <a href="#about" class="scroll-hint">
+      ↓ Scroll to explore
+    </a>
+
+  </div>
+
+  <div class="hero-image">
+   <img src={import.meta.env.BASE_URL + "images/profile.jpg"} alt="Ying-Siou Hong">
+  </div>
+
+</section>
+
+
+   <section class="section about-section" id="about">
+
+  <p class="section-number">01</p>
+
+  <h2>About Me</h2>
+
+  <div class="about-content">
+
+    <div class="about-text">
+      <p>我畢業於國立東華大學公共行政學系，持續自學資訊管理、計算機概論與系統分析，並透過自主專案將理論轉化為可操作的數位成果。</p>
+      <p>公共行政讓我關注組織運作、公共價值、利害關係人與地方發展；資訊管理則提供需求分析、資訊架構、流程改善與系統設計的方法。我希望在兩者之間建立更具體的連結。</p>
+      <p>近期持續開發互動式地方文化資訊系統《曾文溪北，沓沓仔行》、需求澄清工具 Requirement Translator，以及 Violet's MIS Lab 資訊管理知識庫。我的工作重點涵蓋問題定義、資料與內容組織、介面規劃、測試迭代，並運用 AI 輔助實作和除錯。</p>
+      
+      <p><strong>From Real-World Problems to Practical Solutions.</strong></p>
+    </div>
+
+  </div>
+
+</section>
+
+
+<section class="section" id="skills">
+  <p class="section-number">02</p>
+  <h2>Skills &amp; Tools</h2>
+  <div class="section-content skills-list">
+    <div class="skill-item">
+      <h3>Operating Systems &amp; CLI</h3>
+      <p>macOS Terminal、Linux（Ubuntu 自動化測試環境）</p>
+      <p>使用 Mac 進行專案開發，並在溪北專案中運用 Ubuntu Linux 環境執行測試。</p>
+    </div>
+    <div class="skill-item">
+      <h3>Web Development</h3>
+      <p>HTML · CSS · JavaScript · Three.js · Hugo</p>
+    </div>
+    <div class="skill-item">
+      <h3>Development &amp; Testing Tools</h3>
+      <p>Git · GitHub · Pull Request · GitHub Actions · Node.js Test Runner · Playwright</p>
+    </div>
+    <div class="skill-item">
+      <h3>Data Integrity &amp; Security</h3>
+      <p>SHA-256 資料完整性驗證、GitHub CodeQL 程式碼安全檢查</p>
+    </div>
+  </div>
+</section>
+
+    <section class="section" id="projects">
+
+  <p class="section-number">03</p>
+
+  <h2>Projects</h2>
+
+  <div class="project-grid">
+    {projects.map((project) => <ProjectCard project={project} />)}
+  </div>
+
+</section>
+
+
+    <section class="section" id="experience">
+
+  <p class="section-number">04</p>
+
+  <h2>Experience</h2>
+
+  <div class="section-content experience-list">
+
+    <div class="experience-item">
+      <div class="experience-heading">
+        <h3>國立東華大學｜學務處生活輔導組・行政工讀生</h3>
+        <span>2023 — 2025</span>
+      </div>
+      <p>協助學生賃居作業及組內行政業務，運用 Excel 整理大量學生資料，依居住地區分類、統整與核對。</p>
+    </div>
+
+    <div class="experience-item">
+      <div class="experience-heading">
+        <h3>國立東華大學｜課程助教（TA）</h3>
+        <span>2025 — 2026</span>
+      </div>
+      <p>支援六門大學課程的課務行政，包含中華民國憲法、質化研究方法概論及國際大使講座；協助教師整理課程資料、傳達資訊、管理學生雲端平台並回覆課務問題。</p>
+    </div>
+
+    <div class="experience-item">
+      <div class="experience-heading">
+        <h3>佳音英語｜行政老師</h3>
+        <span>2022 — 2026</span>
+      </div>
+      <p>協助日常班務行政與兒童美語課後教學，依學生程度及課程進度準備教材、安排複習與小考。</p>
+    </div>
+
+    <div class="experience-item">
+      <div class="experience-heading">
+        <h3>港明中學｜英語老師</h3>
+        <span>2026 — Present</span>
+      </div>
+      <p>負責英文教學，依課程進度規劃授課內容及課堂練習。</p>
+    </div>
+
+    <div class="experience-item">
+      <div class="experience-heading">
+        <h3>Basketball Referee｜籃球裁判</h3>
+        <span>2024.09 — 2026.06</span>
+      </div>
+      <p>持有籃球裁判證照，參與賽事執法與場上判決，累積即時決策、規則判讀、溝通協調及高壓情境處理經驗。</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+    <section class="section">
+
+  <p class="section-number">05</p>
+
+  <h2>Certifications &amp; Training</h2>
+
+  <div class="section-content">
+
+    <h3>British Council｜英語能力 B1 證書</h3>
+    <p>英語能力證明｜B1 等級</p>
+
+    <h3>Research Ethics and Academic Integrity Training</h3>
+
+    <p>研習結業證明</p>
+
+    <p>
+      完成學術誠信、抄襲防治、文獻與資料來源的倫理使用，
+      以及基本學術探究原則等相關訓練。
+    </p>
+
+  </div>
+
+</section>
+
+
+    <section class="ending">
+
+      <p>Still learning.</p>
+      <p>Still building.</p>
+
+      <h2>Still under construction.</h2>
+
+      <span>尚未裝訂。</span>
+
+    </section>
+
+  <p class="section-number">06</p>
+
+  <h2>Contact</h2>
+
+  <div class="section-content">
+
+    <p>Based in Tainan, Taiwan.</p>
+
+    <p>
+      Email:
+      <a href="mailto:violet930720@gmail.com">
+        violet930720@gmail.com
+      </a>
+    </p>
+
+  </div>
+
+</section>
+
+  </main>
+
+</body>
+</html>
