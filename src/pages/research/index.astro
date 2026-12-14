@@ -1,0 +1,28 @@
+---
+import DetailLayout from '../../layouts/DetailLayout.astro';
+const topics=[
+{title:'Digital Governance｜數位治理',zh:'研究地方資訊分散與數位平台如何影響公共文化資訊的可近性。',en:'Explore fragmented local information and how digital platforms influence access to cultural information.',qzh:'整合式平台能否降低查找地方文化資訊的時間與困難？',qen:'Can an integrated platform reduce time and difficulty in finding local cultural information?',link:'case-studies/xibei-stories/'},
+{title:'Requirements Engineering｜需求工程',zh:'關注 PM、工程師與客戶之間的需求澄清、確認與可追溯性。',en:'Study clarification, confirmation and traceability across project managers, engineers and clients.',qzh:'什麼證據足以支持需求狀態變更為已確認？',qen:'What evidence justifies changing a requirement status to confirmed?',link:'case-studies/requirement-translator/'},
+{title:'Information Systems Evaluation｜資訊系統評估',zh:'研究使用者體驗、資訊查找效率及任務完成情況。',en:'Explore usability, information-finding efficiency and task completion.',qzh:'如何區分系統已完成開發與系統實際產生效益？',qen:'How can implementation completion be distinguished from measurable impact?',link:'case-studies/wordspark/'}
+];
+const base=import.meta.env.BASE_URL;
+---
+<DetailLayout title="Research Interests｜研究興趣" subtitle="把研究問題與實作成果連結，但不將研究構想誤寫成實證結果。 / Linking research questions with practice without claiming unverified impact.">
+  <section class="detail-section">
+    <h2>Research Directions｜研究方向</h2>
+    <div class="detail-grid">
+      {topics.map((t)=><article class="detail-card">
+        <h3>{t.title}</h3>
+        <p>{t.zh}</p><p class="detail-en" lang="en">{t.en}</p>
+        <p><strong>Research Question｜研究問題</strong></p>
+        <p>{t.qzh}</p><p class="detail-en" lang="en">{t.qen}</p>
+        <a class="detail-link" href={base+t.link}>相關案例 / Related case ↗</a>
+      </article>)}
+    </div>
+  </section>
+  <section class="detail-section">
+    <h2>Research Status｜研究進度</h2>
+    <p>上述內容為目前的研究興趣與待驗證問題；尚不代表已完成正式的實證研究。</p>
+    <p class="detail-en" lang="en">These are current research interests and open questions, not claims of completed empirical studies.</p>
+  </section>
+</DetailLayout>
