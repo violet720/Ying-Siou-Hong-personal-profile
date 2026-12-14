@@ -66,5 +66,22 @@ export const projects = [
     ],
     "description": "需求轉譯與澄清輔助工具雛型。透過規則式分析辨識模糊描述、提出澄清問題，探索 PM、SA、工程師及客戶之間的需求共識與可追溯確認流程。",
     "cta": "查看開發紀錄 ↗"
+  },
+  {
+    "number": "06 · FINTECH × DATA ENGINEERING",
+    "title": "Taiwan ETF Monitor & Dividend Cash Flow Planner",
+    "url": "https://violet720.github.io/tw-etf-rebalancer/",
+    "tech": [
+      "Python",
+      "httpx · JSON API",
+      "SQLite",
+      "JavaScript",
+      "HTML / CSS",
+      "pytest",
+      "GitHub Actions",
+      "GitHub Pages"
+    ],
+    "description": "台股 ETF 行情監控與配息現金流規劃系統。從個人 ETF 投資需求出發，以 Python 爬蟲擷取公開行情 JSON，計算折溢價、驗證資料時效並寫入 SQLite；前端提供本金配置、股數試算與 12 個月配息月曆。已建立報酬率及皮爾森相關係數計算函式。配息資料自動擷取、動態再平衡與 LLM 輔助分析仍在規劃中；目前配息試算採手動輸入，不執行真實交易。",
+    "cta": "開啟配息月曆 ↗"
   }
 ];
