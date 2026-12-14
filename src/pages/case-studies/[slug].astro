@@ -1,19 +1,24 @@
 ---
 import DetailLayout from '../../layouts/DetailLayout.astro';
-import { caseStudies } from '../../data/caseStudies';
-export function getStaticPaths(){
- return caseStudies.map((p)=>({params:{slug:p.slug},props:{project:p}}));
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const projects = await getCollection('caseStudies');
+  return projects.map((project) => ({ params: { slug: project.id }, props: { project } }));
 }
-const {project}=Astro.props;
+const { project } = Astro.props;
+const { Content } = await render(project);
 ---
-<DetailLayout title={project.title} subtitle="Case Study｜專案研究與實作紀錄 / Project analysis and implementation notes">
-  {project.sections.map((section)=><section class="detail-section">
-    <h2>{section[0]}</h2>
-    <p>{section[1]}</p><p class="detail-en" lang="en">{section[2]}</p>
-  </section>)}
+<DetailLayout title={project.data.title} subtitle="Case Study｜專案研究與實作紀錄 / Project analysis and implementation notes">
+  <section class="detail-section case-content">
+    <Content />
+  </section>
   <section class="detail-section">
     <h2>Explore｜延伸閱讀</h2>
-    <p><a class="detail-link" href={project.url} target="_blank" rel="noopener noreferrer">專案網站或開發紀錄 / Project website or development log ↗</a></p>
-    <p><a class="detail-link" href={project.source} target="_blank" rel="noopener noreferrer">GitHub Source ↗</a></p>
+    <p><a class="detail-link" href={project.data.url} target="_blank" rel="noopener noreferrer">專案網站或開發紀錄 / Project website or development log ↗</a></p>
+    <p><a class="detail-link" href={project.data.source} target="_blank" rel="noopener noreferrer">GitHub Source ↗</a></p>
   </section>
 </DetailLayout>
+<style is:global>
+  .case-content h2:not(:first-child) { margin-top: 46px; }
+  .case-content p { margin-bottom: 14px; }
+</style>
