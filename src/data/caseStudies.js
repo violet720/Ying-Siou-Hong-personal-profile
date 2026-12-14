@@ -7,8 +7,8 @@ export const caseStudies = [
     "sections": [
       [
         "Background｜背景",
-        "從公共行政對城鄉資源與地方資訊分散的觀察出發，建立認識臺南溪北的單一入口。",
-        "This project starts from a public administration perspective on uneven local visibility and fragmented cultural information in northern Tainan."
+        "我在臺南溪北成長，曾因當地資源較少、發展較慢而感到失望。學習資訊技術後，我試著整理分散的地方文化與景點資訊，做成可以探索的網站。",
+        "I grew up in northern Tainan and often felt frustrated by the limited resources and slower pace of development. As I began learning web development, I tried bringing scattered local stories and places together in one website."
       ],
       [
         "Problem & Requirements｜問題與需求",
@@ -40,8 +40,8 @@ export const caseStudies = [
     "sections": [
       [
         "Background｜背景",
-        "從英文教學現場觀察到的單字練習參與問題出發，嘗試將紙本練習轉為互動式操作。",
-        "WordSpark emerged from classroom observations of vocabulary practice and explores a more interactive learning experience."
+        "在英文教學時，我注意到學生對單字練習的參與情況，因此試著用正在學習的網頁技術，做出可以互動的練習工具。",
+        "While teaching English, I noticed challenges in students' engagement with vocabulary practice. I started building a small interactive tool using the web development skills I was learning."
       ],
       [
         "Problem & Requirements｜問題與需求",
@@ -73,8 +73,8 @@ export const caseStudies = [
     "sections": [
       [
         "Background｜背景",
-        "關注專案管理、工程師與客戶之間對模糊需求的不同理解。",
-        "This prototype explores how clients, project managers and engineers interpret ambiguous requirements."
+        "我想了解專案經理、工程師與客戶為什麼可能對同一項需求有不同理解，因此用這個原型練習需求澄清與確認的邏輯。",
+        "I wanted to understand why project managers, engineers, and clients may interpret the same request differently. This prototype is my way of learning how requirements can be clarified and confirmed."
       ],
       [
         "Problem & Requirements｜問題與需求",
