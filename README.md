@@ -31,7 +31,7 @@
 
 ## 01. Project Overview｜專案概述
 
-本 repository 目前使用 **Astro 5** 建置靜態個人作品集，整合個人資料、專案、經歷與證書。首頁採 Astro 頁面模板，專案卡牌以可重複使用的元件呈現，資料獨立存放。Push 至 `main` 後由 GitHub Actions 使用 Node.js 22 建置並部署至 GitHub Pages。
+本 repository 目前使用 **Astro 5** 建置靜態個人作品集，整合個人資料、專案、案例文章、經歷與證書。首頁採 Astro 頁面模板，專案卡牌以可重複使用的元件呈現，案例文章使用 Markdown 獨立維護。Push 至 `main` 後由 GitHub Actions 使用 Node.js 22 建置並部署至 GitHub Pages。
 
 Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，不屬於本網站的執行依賴；對應原始碼與 PR 見後續章節。
 
@@ -54,12 +54,20 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 - 使用 `ProjectCard.astro` 呈現專案的用途、技術標籤與連結，專案資料集中於 `src/data/projects.js`。
 - 五張卡牌新增 CSS 圖像式封面、懸停效果與響應式排版。
 
-### 4. Experience & Certifications｜經歷與證書
+### 4. Case Studies｜專案案例管理
+
+- 代表作品案例改用 **Astro Content Collections + Markdown** 維護，一個專案對應一份檔案。
+- 每篇案例記錄背景、問題與需求、系統設計、驗證與限制及下一步，保留中英文內容。
+- 透過 `src/content.config.ts` 驗證標題、摘要與網址欄位；`npm run build` 也會先檢查案例段落格式。
+- 原本首頁五張作品卡牌仍由 `src/data/projects.js` 管理，**與 Case Studies 的 Markdown 是兩套不同用途的內容**。
+- [閱讀 Case Studies](https://violet720.github.io/Ying-Siou-Hong-personal-profile/case-studies/) · [新增與維護說明](docs/portfolio-content-guide.md)
+
+### 5. Experience & Certifications｜經歷與證書
 
 - 整理行政工讀、課程助教、英語教學及籃球裁判經歷。
 - 收錄 British Council B1 英語能力證明及學術倫理研習紀錄。
 
-### 5. Automated Deployment｜自動部署
+### 6. Automated Deployment｜自動部署
 
 - Push 至 `main` 後觸發 GitHub Actions。
 - 在 Ubuntu runner 使用 Node.js 22 安裝 Astro 依賴，執行 `npm run build`，產出 `dist/` 靜態網站。
@@ -192,7 +200,7 @@ SHA-256 僅用於比對檔案內容，不驗證資料真實性或更新者身分
 
 ### Portfolio Architecture｜網站架構
 
-個人網站使用 **Astro 5** 靜態架構：`index.astro` 定義首頁與內容區塊、`ProjectCard.astro` 定義可重複使用的卡牌；專案資料由 JavaScript 檔案集中管理。GitHub Actions 建置後部署到 GitHub Pages。
+個人網站使用 **Astro 5** 靜態架構：`index.astro` 定義首頁與內容區塊、`ProjectCard.astro` 定義可重複使用的卡牌；首頁卡牌資料由 JavaScript 檔案集中管理，案例文章則獨立存放於 Markdown，透過 Astro Content Collections 載入。GitHub Actions 建置後部署到 GitHub Pages。
 
 ```text
 src/pages/index.astro ─────────┐
@@ -211,10 +219,33 @@ public/images/profile.jpg ────┘                ▼
 | [`src/pages/index.astro`](src/pages/index.astro) | 首頁、導覽與內容區塊 |
 | [`src/components/ProjectCard.astro`](src/components/ProjectCard.astro) | 可重複使用的專案卡牌 |
 | [`src/data/projects.js`](src/data/projects.js) | 五項專案介紹、技術標籤與連結 |
+| [`src/content/case-studies/`](src/content/case-studies/) | 各專案案例 Markdown 與新增範本 |
+| [`src/content.config.ts`](src/content.config.ts) | Astro Content Collections 欄位與網址驗證 |
+| [`src/pages/case-studies/`](src/pages/case-studies/) | 案例列表及詳細頁面 |
+| [`scripts/validate-case-studies.mjs`](scripts/validate-case-studies.mjs) | 建置前檢查案例段落 |
 | [`src/styles/global.css`](src/styles/global.css) | 色彩、排版、卡牌封面與響應式樣式 |
 | [`astro.config.mjs`](astro.config.mjs) | GitHub Pages 子路徑與靜態輸出設定 |
 | [`package.json`](package.json) | Astro 依賴與建置指令 |
 | [`.github/workflows/hugo.yml`](.github/workflows/hugo.yml) | Astro 建置與部署流程（沿用舊檔名） |
+
+### Case Studies Content Workflow｜案例內容維護
+
+```text
+src/content/case-studies/*.md
+          ↓
+src/content.config.ts（欄位及網址驗證）
+          ↓
+scripts/validate-case-studies.mjs（五段標題檢查）
+          ↓
+Astro Content Collections
+          ↓
+src/pages/case-studies/ → GitHub Pages
+```
+
+- [案例範本](src/content/case-studies/_template.md)：複製後以專案英文識別名命名，例如 `my-project.md`。
+- [內容維護指南](docs/portfolio-content-guide.md)：包含必填欄位、段落格式、建置與發布步驟。
+- 現有 Markdown 案例：Xibei Stories、WordSpark、Requirement Translator；新增案例不需修改 Case Studies 的頁面程式。
+- 這套流程只管理案例文章，首頁卡牌仍使用 `src/data/projects.js`，所以新增案例不會自動新增首頁卡牌。
 
 ### Deployment｜部署流程
 
