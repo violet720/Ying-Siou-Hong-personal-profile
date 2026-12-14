@@ -24,7 +24,7 @@ Python 行情管線使用 httpx 擷取 TWSE MIS 公開 JSON 端點，檢查資�
 
 <p class="detail-en" lang="en">The Python pipeline retrieves public TWSE MIS JSON through httpx, validates timestamps and values, calculates premiums/discounts, and stores quotes in SQLite with a composite uniqueness constraint. The static frontend implements a dividend calendar, share estimation, and browser storage. The two workflows remain independent; dividend schedules and reference prices are manually entered.</p>
 
-## Mathematical Model｜數學與統計模型
+### Mathematical Model｜數學與統計模型
 
 目前試算以本金 B、配置權重 wᵢ 和參考市價 pᵢ 計算整數股數 nᵢ = floor(B × wᵢ / pᵢ)，每月預估現金流為 Cₘ = Σ nᵢ × dᵢ,ₘ，其中 dᵢ,ₘ 為該標的於月份 m 的每股預估配息。現有網頁提供年度合計、平均月收入及月份涵蓋數；Python 已建立簡單報酬率及皮爾森相關係數函式。
 
