@@ -30,7 +30,7 @@ Describe the design and implementation.
 
 State what is verified and what remains uncertain.
 
-## Next Steps｜後續規劃
+## Next Steps｜後續研究
 
 寫下下一步想檢查或改善的內容。
 
