@@ -20,7 +20,7 @@ const layers=[
     <p>以下為跨領域設計方法的概念流程；實際研究與實作可反覆迭代。</p>
     <p class="detail-en" lang="en">A conceptual interdisciplinary workflow. Real projects involve feedback and iteration.</p>
     <div class="detail-flow" role="list" aria-label="Problem solving process">
-      {stages.map((s,i)=><><div class="detail-step" role="listitem"><strong>{s[0]}</strong><span>{s[1]}</span></div>{i<stages.length-1&&<div class="detail-arrow" aria-hidden="true">↓</div>}</>)}
+      {stages.map((s,i)=><div><div class="detail-step" role="listitem"><strong>{s[0]}</strong><span>{s[1]}</span></div>{i<stages.length-1&&<div class="detail-arrow" aria-hidden="true">↓</div>}</div>)}
     </div>
   </section>
   <section class="detail-section">
@@ -28,7 +28,7 @@ const layers=[
     <p>這是依目前功能整理的概念分層，不代表各模組具有獨立後端服務。</p>
     <p class="detail-en" lang="en">A conceptual grouping of implemented features, not a claim of separate backend services.</p>
     <div class="detail-flow" role="list" aria-label="Xibei system layers">
-      {layers.map((s,i)=><><div class="detail-step" role="listitem"><strong>{s[0]}</strong><span>{s[1]}</span></div>{i<layers.length-1&&<div class="detail-arrow" aria-hidden="true">↓</div>}</>)}
+      {layers.map((s,i)=><div><div class="detail-step" role="listitem"><strong>{s[0]}</strong><span>{s[1]}</span></div>{i<layers.length-1&&<div class="detail-arrow" aria-hidden="true">↓</div>}</div>)}
     </div>
   </section>
 </DetailLayout>
