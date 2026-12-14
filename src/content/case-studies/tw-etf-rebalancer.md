@@ -20,7 +20,7 @@ summaryEn: "An individual-investor project exploring dividend payment coverage u
 
 ## System Design｜系統設計
 
-Python 行情管線使用 httpx 擷取 TWSE MIS 公開 JSON 端點，檢查資料格式與時間、計算折溢價，再寫入 SQLite。利用 ETF 代號與來源時間的唯一約束避免重複紀錄。靜態前端以 HTML、CSS、JavaScript 實作櫻花粉配息月曆、可買股數試算及 localStorage，並透過 GitHub Pages 部署。目前兩條資料流程獨立，配息月份與參考市價仍須手動輸入。
+Python 行情管線使用 httpx 擷取 TWSE MIS 公開 JSON 端點，檢查資料格式與時間、計算折溢價，再寫入 SQLite。利用 ETF 代號與來源時間的唯一約束避免重複紀錄。靜態前端以 HTML、CSS、JavaScript 實作配息月曆、可買股數試算及 localStorage，並透過 GitHub Pages 部署。目前兩條資料流程獨立，配息月份與參考市價仍須手動輸入。
 
 <p class="detail-en" lang="en">The Python pipeline retrieves public TWSE MIS JSON through httpx, validates timestamps and values, calculates premiums/discounts, and stores quotes in SQLite with a composite uniqueness constraint. The static frontend implements a dividend calendar, share estimation, and browser storage. The two workflows remain independent; dividend schedules and reference prices are manually entered.</p>
 
