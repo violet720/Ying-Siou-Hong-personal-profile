@@ -689,3 +689,49 @@ nav a {
   .project-tech { gap: 7px; margin: 2px 0 17px; }
   .project-tech-tag { font-size: 11px; padding: 4px 10px; }
 }
+
+
+/* Portfolio 2.0 navigation: align with the Projects content column, not the numbered gutter. */
+#projects > .portfolio-deep-links {
+  grid-column: 3 / 4;
+  grid-row: 2;
+  min-width: 0;
+  width: 100%;
+  max-width: 720px;
+  margin-top: 34px;
+  padding-top: 25px;
+  border-top: 1px solid var(--line);
+  overflow-wrap: normal;
+  word-break: normal;
+}
+#projects > .portfolio-deep-links p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+}
+#projects > .portfolio-deep-links p:first-child {
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: var(--accent);
+  letter-spacing: 0.035em;
+}
+#projects > .portfolio-deep-links a {
+  display: block;
+  width: 100%;
+  padding: 10px 0;
+  color: var(--text);
+  text-decoration: none;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+#projects > .portfolio-deep-links a:hover,
+#projects > .portfolio-deep-links a:focus-visible {
+  color: var(--accent);
+}
+@media (max-width: 820px) {
+  #projects > .portfolio-deep-links {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    margin-top: 12px;
+  }
+}
