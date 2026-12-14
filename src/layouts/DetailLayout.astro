@@ -1,0 +1,59 @@
+---
+import '../styles/global.css';
+const { title, subtitle } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title} | Ying-Siou Hong</title>
+  <meta name="description" content={subtitle} />
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href={base}>Ying-Siou Hong</a>
+    <nav aria-label="Portfolio navigation">
+      <a href={base}>Home / 首頁</a>
+      <a href={base + 'case-studies/'}>Case Studies</a>
+      <a href={base + 'research/'}>Research</a>
+      <a href={base + 'systems/'}>Systems</a>
+    </nav>
+  </header>
+  <main class="detail-page">
+    <header class="detail-intro">
+      <p class="detail-eyebrow">PUBLIC ADMINISTRATION × INFORMATION MANAGEMENT</p>
+      <h1>{title}</h1>
+      <p>{subtitle}</p>
+    </header>
+    <slot />
+    <footer class="detail-footer">
+      <a href={base}>← Back to Portfolio / 返回作品集</a>
+      <span>From Real-World Problems to Practical Solutions.</span>
+    </footer>
+  </main>
+</body>
+</html>
+<style is:global>
+  .detail-page { max-width:1050px; padding-bottom:72px; }
+  .detail-intro { padding:85px 0 55px; border-bottom:1px solid var(--line); }
+  .detail-eyebrow { color:var(--accent); font-size:12px; letter-spacing:.13em; }
+  .detail-intro h1 { font:500 clamp(38px,5vw,62px)/1.2 "Playfair Display",Georgia,serif; margin:18px 0; }
+  .detail-intro>p:last-child { max-width:700px; color:var(--muted); }
+  .detail-section { padding:52px 0; border-bottom:1px solid var(--line); }
+  .detail-section h2 { font:500 29px/1.35 "Playfair Display",Georgia,serif; margin:0 0 20px; }
+  .detail-section h3 { margin:0 0 9px; font-size:18px; }
+  .detail-section p { margin:0 0 14px; }
+  .detail-en { color:var(--muted); }
+  .detail-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+  .detail-card { border:1px solid var(--line); border-radius:8px; padding:22px; min-width:0; }
+  .detail-card p:last-child { margin-bottom:0; }
+  .detail-link { color:var(--accent); text-decoration:underline; text-underline-offset:4px; }
+  .detail-footer { display:flex; gap:20px; justify-content:space-between; flex-wrap:wrap; padding:38px 0; color:var(--muted); font-size:13px; }
+  .detail-flow { display:grid; gap:8px; max-width:720px; }
+  .detail-step { padding:19px 22px; border:1px solid var(--line); border-radius:8px; background:rgba(118,103,131,.035); }
+  .detail-step strong { display:block; }
+  .detail-arrow { text-align:center; color:var(--accent); }
+  @media(max-width:680px){.detail-grid{grid-template-columns:1fr}.detail-intro{padding:55px 0 38px}.detail-section{padding:34px 0}.detail-page{padding-bottom:30px}}
+</style>

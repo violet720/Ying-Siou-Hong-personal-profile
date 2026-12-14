@@ -114,6 +114,13 @@ import { projects } from '../data/projects';
     {projects.map((project) => <ProjectCard project={project} />)}
   </div>
 
+  <div class="portfolio-deep-links" aria-label="Portfolio details">
+    <p><strong>Explore More｜深入探索</strong></p>
+    <p><a href={import.meta.env.BASE_URL + 'case-studies/'}>Case Studies｜專案案例研究 ↗</a></p>
+    <p><a href={import.meta.env.BASE_URL + 'research/'}>Research Interests｜研究興趣 ↗</a></p>
+    <p><a href={import.meta.env.BASE_URL + 'systems/'}>Systems Thinking｜系統思維與架構 ↗</a></p>
+  </div>
+
 </section>
 
 
