@@ -1,0 +1,19 @@
+---
+import DetailLayout from '../../layouts/DetailLayout.astro';
+import { caseStudies } from '../../data/caseStudies';
+const base=import.meta.env.BASE_URL;
+---
+<DetailLayout title="Case Studies｜專案案例研究" subtitle="從問題辨識、需求分析到系統設計與驗證。 / From problem discovery to system design and verification.">
+  <section class="detail-section">
+    <h2>Selected Work｜代表作品</h2>
+    <p>每個案例分別記錄背景、需求、實作方式、限制與下一步。</p>
+    <p class="detail-en">Each case documents context, requirements, implementation, limitations and next steps.</p>
+    <div class="detail-grid">
+      {caseStudies.map((p)=><article class="detail-card">
+        <h3>{p.title}</h3>
+        <p>{p.sections[0][1]}</p><p class="detail-en">{p.sections[0][2]}</p>
+        <a class="detail-link" href={base+'case-studies/'+p.slug+'/'}>閱讀案例 / Read case study ↗</a>
+      </article>)}
+    </div>
+  </section>
+</DetailLayout>
