@@ -73,15 +73,29 @@ export const projects = [
     "url": "https://violet720.github.io/tw-etf-rebalancer/",
     "tech": [
       "Python",
-      "httpx · JSON API",
       "SQLite",
       "JavaScript",
-      "HTML / CSS",
+      "WMA",
+      "Operations Research",
+      "LLM · Manual Handoff",
       "pytest",
-      "GitHub Actions",
-      "GitHub Pages"
+      "GitHub Actions"
     ],
-    "description": "台股 ETF 行情監控與配息現金流規劃系統。從個人 ETF 投資需求出發，以 Python 爬蟲擷取公開行情 JSON，計算折溢價、驗證資料時效並寫入 SQLite；前端提供本金配置、股數試算與 12 個月配息月曆。已建立報酬率及皮爾森相關係數計算函式。配息資料自動擷取、動態再平衡與 LLM 輔助分析仍在規劃中；目前配息試算採手動輸入，不執行真實交易。",
+    "description": "從個人 ETF 投資需求出發，整合公開行情、折溢價監控、本金配置與全年配息月曆。以加權移動平均法估算年度配息，透過標準差、變異係數與受限制離散最佳化分析每月現金流穩定性。LLM 輔助分析目前採手動資料交接，尚未串接 API；配息資料由使用者輸入，不執行真實交易。",
     "cta": "開啟配息月曆 ↗"
+  },
+  {
+    "number": "07 · PROJECT ENGINEERING × INFORMATION SYSTEMS",
+    "title": "Project Engineer Learning",
+    "url": "https://github.com/violet720/Project-Engineer-learning",
+    "tech": [
+      "BOM",
+      "NPI",
+      "MRP",
+      "Excel",
+      "ERP / PLM · Learning"
+    ],
+    "description": "科技製造業專案工程自主學習紀錄。從 BOM、NPI 與物料管理出發，整理工程變更、料況追蹤及企業資訊系統的業務流程，透過模擬案例與錯題訂正建立基礎。Python、R 與資料分析工具列為後續實作方向，並非企業實際工程經驗。",
+    "cta": "查看學習與實作紀錄 ↗"
   }
 ];
