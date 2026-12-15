@@ -50,16 +50,16 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 
 ### 3. Project Portfolio｜作品集
 
-- 列出五項自主專案，提供網站或 GitHub 原始碼連結。
+- 列出七項自主專案，提供網站或 GitHub 原始碼連結。
 - 使用 `ProjectCard.astro` 呈現專案的用途、技術標籤與連結，專案資料集中於 `src/data/projects.js`。
-- 五張卡牌新增 CSS 圖像式封面、懸停效果與響應式排版。
+- 作品卡牌使用 CSS 樣式、懸停效果與響應式排版。
 
 ### 4. Case Studies｜專案案例管理
 
 - 代表作品案例改用 **Astro Content Collections + Markdown** 維護，一個專案對應一份檔案。
 - 每篇案例記錄背景、問題與需求、系統設計、驗證與限制及下一步，保留中英文內容。
 - 透過 `src/content.config.ts` 驗證標題、摘要與網址欄位；`npm run build` 也會先檢查案例段落格式。
-- 原本首頁五張作品卡牌仍由 `src/data/projects.js` 管理，**與 Case Studies 的 Markdown 是兩套不同用途的內容**。
+- 首頁七張作品卡牌仍由 `src/data/projects.js` 管理，**與 Case Studies 的 Markdown 是兩套不同用途的內容**。
 - [閱讀 Case Studies](https://violet720.github.io/Ying-Siou-Hong-personal-profile/case-studies/) · [新增與維護說明](docs/portfolio-content-guide.md)
 
 ### 5. Experience & Certifications｜經歷與證書
@@ -90,8 +90,8 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 ### Astro Migration & Visual Refresh｜框架遷移與視覺改版
 
 - **框架重構：** Hugo → Astro 5。首頁使用 `src/pages/index.astro`，卡牌使用 `ProjectCard.astro`。
-- **資料與介面分離：** 五個作品的名稱、介紹、技術標籤與連結集中於 `src/data/projects.js`。
-- **視覺設計：** 重新調整 Hero 標題、首頁操作入口及照片外框，並使用 CSS 為五個專案繪製不同色系封面。
+- **資料與介面分離：** 七個作品的名稱、介紹、技術標籤與連結集中於 `src/data/projects.js`。
+- **視覺設計：** 重新調整 Hero 標題、首頁操作入口及照片外框，並使用 CSS 為原有專案繪製不同色系封面。
 - **持續部署：** Node.js 22、GitHub Actions、Astro 靜態建置與 GitHub Pages；已設定專案子路徑。
 - **變更紀錄：** [Astro 重構 PR #1](../../pull/1) · [視覺改版 PR #2](../../pull/2)。
 - **驗證範圍：** GitHub Actions 建置與部署成功；不同裝置的畫面與互動仍需持續檢查。
@@ -105,6 +105,8 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 | **WordSpark** | 英語單字互動練習與題庫 | HTML、CSS、JavaScript | [Live](https://violet720.github.io/WordSpark-An-Interactive-Vocabulary-Learning-App/) |
 | **Violet's MIS Lab** | MIS、ERP、系統分析與資訊管理知識整理 | Docusaurus、Markdown | [Live](https://violet720.github.io/violet-mis-lab/) |
 | **Violet's Literature**《尚未裝訂。》 | 個人寫作與數位內容展示 | Web UI、內容架構 | [Live](https://violet720.github.io/Violet-s-Literature/) |
+| **Taiwan ETF Monitor & Dividend Cash Flow Planner** | 行情與折溢價監控、年度配息預估、月現金流及配置分析 | Python、SQLite、JavaScript、WMA、OR、LLM 手動交接 | [Live](https://violet720.github.io/tw-etf-rebalancer/) / [Source](https://github.com/violet720/tw-etf-rebalancer) |
+| **Project Engineer Learning** | BOM、NPI、MRP、物料及企業資訊系統自主學習；後續實作規劃 | Excel、BOM、ERP / PLM（學習中） | [Source](https://github.com/violet720/Project-Engineer-learning) |
 
 ## 05. Engineering Practice｜工程實作
 
@@ -218,7 +220,7 @@ public/images/profile.jpg ────┘                ▼
 | --- | --- |
 | [`src/pages/index.astro`](src/pages/index.astro) | 首頁、導覽與內容區塊 |
 | [`src/components/ProjectCard.astro`](src/components/ProjectCard.astro) | 可重複使用的專案卡牌 |
-| [`src/data/projects.js`](src/data/projects.js) | 五項專案介紹、技術標籤與連結 |
+| [`src/data/projects.js`](src/data/projects.js) | 七項專案介紹、技術標籤與連結 |
 | [`src/content/case-studies/`](src/content/case-studies/) | 各專案案例 Markdown 與新增範本 |
 | [`src/content.config.ts`](src/content.config.ts) | Astro Content Collections 欄位與網址驗證 |
 | [`src/pages/case-studies/`](src/pages/case-studies/) | 案例列表及詳細頁面 |
@@ -261,7 +263,7 @@ src/pages/case-studies/ → GitHub Pages
 | Scope | Item | Status | Next Action |
 | --- | --- | --- | --- |
 | Personal Portfolio | Astro 5 重構、GitHub Actions 自動建置與 Pages 部署 | 已實作 | 檢查網站連結、CSS 與照片是否正常 |
-| Personal Portfolio | 首頁 Hero、五張卡牌封面、響應式排版 | 已調整 | 於桌面與手機實際檢查可讀性、版面溢出 |
+| Personal Portfolio | 首頁 Hero、作品卡牌封面、響應式排版 | 已調整 | 於桌面與手機實際檢查可讀性、版面溢出 |
 | Personal Portfolio | README 技術與專案資訊 | 持續維護 | 隨功能變更更新文件及對應證據連結 |
 | Project Portfolio | 代表作品展示 | 待補強 | 加入截圖、操作流程與可重現的測試方式 |
 | Xibei Stories | JSON SHA-256 基準比對及 Ubuntu CI | 已實作 | 補充資料異動的負向測試與基準值審查流程 |
