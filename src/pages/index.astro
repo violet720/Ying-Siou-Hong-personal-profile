@@ -25,6 +25,7 @@ import { projects } from '../data/projects';
   <a href="#experience">Experience</a>
   <a href="https://hackmd.io/@siou-me-what-to-do/SJHpgSI9ze" target="_blank" rel="noopener noreferrer">Notes ↗</a>
   <a href="#contact">Contact</a>
+  <button type="button" class="pdf-print" id="pdf-print">Save PDF</button>
 </nav>
   </header>
 
@@ -212,6 +213,7 @@ import { projects } from '../data/projects';
 
     </section>
 
+  <section class="section" id="contact">
   <p class="section-number">06</p>
 
   <h2>Contact</h2>
@@ -243,5 +245,43 @@ import { projects } from '../data/projects';
 
   </main>
 
+<script>
+  document.getElementById('pdf-print')?.addEventListener('click', async () => {
+    await document.fonts.ready;
+    window.print();
+  });
+</script>
+<style is:global>
+.pdf-print { font: inherit; font-size: 14px; color: var(--accent); background: transparent; border: 1px solid var(--line); padding: 3px 10px; cursor: pointer; }
+@media print {
+  @page { size: A4; margin: 14mm; }
+  html, body { background: white; font-size: 10pt; line-height: 1.55; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .navbar, .scroll-hint, .ending, .pdf-print { display: none !important; }
+  main { max-width: none; padding: 0; margin: 0; }
+  .hero { min-height: 0; padding: 0 0 6mm; grid-template-columns: 1fr 34mm; gap: 6mm; break-inside: avoid; }
+  .hero h1 { font-size: 30pt; line-height: 1.1; margin: 0 0 3mm; }
+  .hero-text { font-size: 11pt; }
+  .hero-image { width: 34mm; }
+  .hero-image img { height: 43mm; }
+  .eyebrow { margin: 0 0 3mm; }
+  .section { display: block; padding: 5mm 0; }
+  .section-number { font-size: 9pt; }
+  .section h2 { font-size: 20pt; margin: 0 0 3mm; break-after: avoid; }
+  .about-content { display: block; }
+  .about-text, .section-content { max-width: none; }
+  .about-text p, .section-content p, .project-card p { font-size: 10pt; line-height: 1.55; margin: 0 0 2mm; color: #333; }
+  .skill-item, .experience-item, .project-card { break-inside: avoid; padding: 3mm 0; margin: 0; min-height: 0; }
+  .section-content h3, .skill-item h3, .experience-heading h3 { font-size: 11pt; margin: 2mm 0; break-after: avoid; }
+  .project-grid { display: block; }
+  .project-card { display: block; padding: 3mm; margin-bottom: 3mm; }
+  .project-card h3 { font-size: 14pt; margin: 1mm 0 2mm; }
+  .project-tech { gap: 1mm; margin: 1mm 0; }
+  .project-tech-tag { font-size: 8pt; padding: 0 2mm; }
+  #projects > .portfolio-deep-links { margin-top: 3mm; padding-top: 2mm; break-inside: avoid; }
+  #projects > .portfolio-deep-links a { padding: 1mm 0; }
+  .experience-heading { display: flex; flex-direction: row; flex-wrap: wrap; }
+  a { text-decoration: underline; }
+}
+</style>
 </body>
 </html>
