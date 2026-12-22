@@ -76,7 +76,7 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 ### 5. Experience & Certifications｜經歷與證書
 
 - 整理行政工讀、課程助教、英語教學及籃球裁判經歷。
-- 收錄 British Council EnglishScore Speaking（CEFR B1、354 分）、C 級籃球運動裁判證及臺灣學術倫理教育資源中心修課證明（6 小時、18 單元）。
+- 收錄 British Council EnglishScore Speaking、C 級籃球運動裁判證及臺灣學術倫理教育資源中心修課證明。
 - 證書採文字連結，不於首頁直接展開圖片或 PDF；提供 Save PDF 功能。
 
 ### 6. Automated Deployment｜自動部署
