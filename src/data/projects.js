@@ -23,7 +23,7 @@ export const projects = [
       "JavaScript",
       "localStorage"
     ],
-    "description": "從英文教學現場的觀察出發，希望透過互動式設計，讓學生在單字學習上有更多參與感與注意力。",
+    "description": "從英文教學現場出發，設計全班搶答與個人輸入雙模式、自訂題庫、倒數與關卡挑戰、即時判分及當次錯題再練習。以需求分析與遊戲化改善練習流程，尚未正式驗證學習成效。",
     "cta": "前往網站 ↗"
   },
   {
@@ -38,7 +38,7 @@ export const projects = [
       "Python",
       "R · 離線統計"
     ],
-    "description": "《曾文溪北，沓沓仔行》｜公共行政 × 資訊管理的互動式文化資訊系統。整合 12 個行政區、37 個探索項目、13 篇地方故事與 3D／2D 導覽；使用 Node.js SHA-256 驗證四份 JSON 資料，並透過 GitHub Actions Ubuntu Linux Runner 執行 CI 測試。",
+    "description": "《曾文溪北，沓沓仔行》｜整合 16 個行政區、46 筆探索項目、13 篇地方故事及 24 筆跨區文化關聯。從 3D／2D 地方文化導覽延伸至 GIS、空間統計（Moran’s I、LISA）、高齡就醫與交通資源探索；健保診所名冊已擷取 337 筆符合條件的資料。醫療可及性模型及完整交通成本仍待驗證。",
     "cta": "探索 3D 溪北小島 ↗"
   },
   {
@@ -89,13 +89,28 @@ export const projects = [
     "title": "Project Engineer Learning",
     "url": "https://github.com/violet720/Project-Engineer-learning",
     "tech": [
-      "BOM",
-      "NPI",
-      "MRP",
       "Excel",
-      "ERP / PLM · Learning"
+      "BOM / MRP / NPI",
+      "ECR / ECN",
+      "ERP · Learning",
+      "Python · AI-assisted",
+      "GitHub Actions"
     ],
-    "description": "科技製造業專案工程自主學習紀錄。從 BOM、NPI 與物料管理出發，整理工程變更、料況追蹤及企業資訊系統的業務流程，透過模擬案例與錯題訂正建立基礎。Python、R 與資料分析工具列為後續實作方向，並非企業實際工程經驗。",
+    "description": "從科技製造業的物料與工程管理問題出發，完成 BOM 差異比對、MRP 缺料分析、ECN 工程變更及 NPI 甘特圖四項 Excel 入門實作；延伸至 BOM 自動比對，兩次統計摘要與預期相符（50% → 75%）。另整理 ERP 理論、錯題、40 題面試題庫與 STAR 模板。為自主學習，非企業實務經驗。",
     "cta": "查看學習與實作紀錄 ↗"
+  },
+  {
+    "number": "08 · BUSINESS PROCESS AUTOMATION",
+    "title": "Workflow Automation Lab",
+    "url": "https://github.com/violet720/Workflow-Automation-Lab",
+    "tech": [
+      "Python",
+      "CSV",
+      "GitHub Actions",
+      "Excel",
+      "Functional Testing"
+    ],
+    "description": "從重複性資料處理出發，探索商業流程自動化。首個案例將 BOM 自動比對從 PJE 專案移植至獨立學習實驗室，透過 GitHub Actions 觸發分析、輸出報表與人工核對；原案例已驗證兩次摘要，新專案執行尚待確認。研究流程自動化仍在學習中。",
+    "cta": "查看自動化學習紀錄 ↗"
   }
 ];
