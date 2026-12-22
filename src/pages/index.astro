@@ -191,12 +191,12 @@ import { projects } from '../data/projects';
     <h3>British Council EnglishScore Speaking｜英語口說能力認證</h3>
     <p>CEFR B1 Intermediate｜354 分｜2024.12.31</p>
     <p>Communication 300 · Fluency 384 · Pronunciation 380</p>
-    <a href="https://raw.githubusercontent.com/violet720/Ying-Siou-Hong-personal-profile/main/englishscore-public.jpg" target="_blank" rel="noopener noreferrer" style="display:block;max-width:320px;margin:12px 0 20px;"><img src="https://raw.githubusercontent.com/violet720/Ying-Siou-Hong-personal-profile/main/englishscore-public.jpg" alt="British Council EnglishScore 英語口說證書" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid currentColor;border-radius:4px;" /><span style="font-size:0.85em;">查看證書原圖 ↗</span></a>
+    <a href="https://raw.githubusercontent.com/violet720/Ying-Siou-Hong-personal-profile/main/englishscore-public.jpg" target="_blank" rel="noopener noreferrer" style="display:block;max-width:320px;margin:12px 0 20px;"><img src="https://raw.githubusercontent.com/violet720/Ying-Siou-Hong-personal-profile/main/englishscore-public.jpg" alt="British Council EnglishScore 英語口說證書" loading="eager" style="display:block;width:100%;height:auto;border:1px solid currentColor;border-radius:4px;" /><span style="font-size:0.85em;">查看證書原圖 ↗</span></a>
     <p>CEFR reference｜多益口說 B1 參考門檻 120/200；聽讀 B1 參考門檻 550/990（非本人多益成績，不能直接換算）。<a href="https://www.toeic.com.tw/quick-links/faq/how-to-choose/" target="_blank" rel="noopener noreferrer">TOEIC CEFR 對照表</a></p>
 
     <h3>Class C Basketball Referee License｜C 級籃球運動裁判證</h3>
     <p>中華民國籃球協會｜有效期限至 2030.05.24</p>
-    <a href="https://raw.githubusercontent.com/violet720/Ying-Siou-Hong-personal-profile/main/referee-public.jpg" target="_blank" rel="noopener noreferrer" style="display:block;max-width:320px;margin:12px 0 20px;"><img src="https://raw.githubusercontent.com/violet720/Ying-Siou-Hong-personal-profile/main/referee-public.jpg" alt="C 級籃球裁判證" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid currentColor;border-radius:4px;" /><span style="font-size:0.85em;">查看證書原圖 ↗</span></a>
+    <a href="https://raw.githubusercontent.com/violet720/Ying-Siou-Hong-personal-profile/main/referee-public.jpg" target="_blank" rel="noopener noreferrer" style="display:block;max-width:320px;margin:12px 0 20px;"><img src="https://raw.githubusercontent.com/violet720/Ying-Siou-Hong-personal-profile/main/referee-public.jpg" alt="C 級籃球裁判證" loading="eager" style="display:block;width:100%;height:auto;border:1px solid currentColor;border-radius:4px;" /><span style="font-size:0.85em;">查看證書原圖 ↗</span></a>
 
     <h3>Research Ethics and Academic Integrity Training</h3>
 
@@ -258,6 +258,10 @@ import { projects } from '../data/projects';
 <script>
   document.getElementById('pdf-print')?.addEventListener('click', async () => {
     await document.fonts.ready;
+    await Promise.allSettled(Array.from(document.images, image => {
+      image.loading = 'eager';
+      return image.decode();
+    }));
     window.print();
   });
 </script>
