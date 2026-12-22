@@ -110,9 +110,34 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 
 ## 04. Project Portfolio｜專案總覽
 
+### Flagship Project｜核心代表作
+
+**《曾文溪北，沓沓仔行》Xibei Stories**
+
+> 公共行政 × 資訊管理 × 空間統計 × 作業研究
+
+從家鄉的地方文化資訊分散問題出發，整合臺南曾文溪以北的文化、信仰、產業與自然生態，並延伸探索人口高齡化、醫療及交通資源配置。以公共行政的問題意識與社會科學研究方法為基礎，結合資訊技術及數學模型，探索地方議題與可能的改善方向。
+
+**實作成果：** 16 個行政區、46 筆探索項目、13 篇故事、24 筆跨區文化關聯；已擷取 337 筆符合條件的健保診所名冊資料。
+
+| Area | Practice |
+| --- | --- |
+| 公共行政與研究 | 地方治理、區域發展、公共資源配置、問題定義與資料查核 |
+| GIS 與空間統計 | 行政界線、人口分布、Moran's I、LISA、排列檢定 |
+| 數學模型與作業研究 | 隨機抽樣、BFS、動態規劃、最小成本流 |
+| 數位產品開發 | 3D／2D 導覽、Three.js、Vue 3、Leaflet、Python、R |
+| 資料治理與工程實作 | SHA-256、CodeQL、Playwright、GitHub Actions |
+
+**個人貢獻：** 主導地方內容、問題定義、需求與介面規劃，透過自主學習及 AI 協作進行實作、測試與修正。
+
+**研究限制：** 醫療可及性模型、診所定位及完整交通成本仍待驗證；供應鏈與部分地景功能為模擬，不代表已完成正式政策成效評估。
+
+[Live Demo｜探索溪北小島](https://violet720.github.io/xibei-stories-/) · [Source & Docs｜原始碼與研究文件](https://github.com/violet720/xibei-stories-) · [Spatial Analysis｜空間統計](https://violet720.github.io/xibei-stories-/spatial.html)
+
+### Other Projects｜其他自主實作
+
 | Project | Scope / Outcome | Stack / Practice | Links |
 | --- | --- | --- | --- |
-| **Xibei Stories《曾文溪北，沓沓仔行》** | 整合16區、46筆探索項目、13篇故事、24筆文化關聯；建立3D／2D導覽、GIS與空間統計，擷取337筆診所資料。醫療可及性模型仍待驗證。 | JavaScript、Three.js、Vue 3、Leaflet · GIS、Python、R · 離線統計 | [Project](https://violet720.github.io/xibei-stories-/) |
 | **Project Engineer Learning** | 完成BOM、MRP、ECN、NPI四項Excel模擬實作；自動比對摘要兩次核對符合預期（50%→75%）。 | Excel、BOM / MRP / NPI、ECR / ECN、ERP · Learning、Python · AI-assisted、GitHub Actions | [Project](https://github.com/violet720/Project-Engineer-learning) |
 | **Workflow Automation Lab** | 移植BOM自動比對案例，建立CSV輸入、Python比對、GitHub Actions觸發及報表輸出流程；獨立專案仍待重新驗證。 | Python、CSV、GitHub Actions、Excel、Functional Testing | [Project](https://github.com/violet720/Workflow-Automation-Lab) |
 | **Requirement Translator** | 建立規則式需求辨識、澄清問題、使用者故事與驗收條件的初步雛型；完整確認機制仍在規劃。 | HTML、CSS、JavaScript、Rules-based Logic | [Project](https://github.com/violet720/Requirement-Translator) |
