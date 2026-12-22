@@ -1,11 +1,11 @@
 # Ying-Siou Hong｜Personal Portfolio
 
-> **Public Administration | Information Engineering & Management**  
+> **Public Administration | Information Management**  
 > From Real-World Problems to Practical Solutions.
 
-**背景：** 國立東華大學公共行政學系畢業；持續學習資訊工程與資訊管理  
+**背景：** 國立東華大學公共行政學系畢業；持續學習資訊管理、系統分析與企業流程  
 **專案定位：** Astro 個人履歷、作品集與技術實作紀錄  
-**實作方向：** 需求分析、系統與流程規劃、前端開發、資料管理、自動化測試、資訊安全  
+**實作方向：** 公共問題分析、需求與流程規劃、資料分析、數學建模、數位產品、自動化與資訊安全  
 **線上網站：** [Ying-Siou Hong｜Personal Profile](https://violet720.github.io/Ying-Siou-Hong-personal-profile/)  
 **GitHub：** [@violet720](https://github.com/violet720)  
 **LinkedIn：** [Ying-Siou Hong](https://www.linkedin.com/in/ying-siou-hong-1b972844b/)  
@@ -40,32 +40,44 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 ### 1. Personal Profile｜個人資料
 
 - 首頁呈現姓名、照片、個人簡介與專業方向。
-- About Me 說明公共行政背景，以及目前的資訊工程與管理學習、實作經驗。
+- About Me 說明公共行政背景，以及目前的資訊管理學習與實作經驗。
 - 導覽列提供區塊錨點與外部 HackMD 筆記連結。
 
 ### 2. Skills & Tools｜技術與工具
 
-- 依開發環境、Web Development、測試工具及資料完整性／資安檢查分類。
-- 區分 macOS 本機開發與 Ubuntu runner 的 CI 工作環境。
+- 以「專業能力、方法與工具、實際應用」三欄整理七大能力領域，並提供手機與 PDF 的適應性排版。
+
+| 專業能力 | 方法與工具 | 實際應用 |
+| --- | --- | --- |
+| 公共行政與組織管理 | 公共問題辨識、政策分析、地方治理、資源配置、權責分工、利害關係人分析 | 溪北地方議題探索、需求轉譯與流程改善 |
+| 研究方法與資料分析 | 質量化研究基礎、文獻查核、Excel、CSV、JSON | 萬筆學生資料整合、差異比對及異常報表 |
+| 企業資訊系統與專案管理 | MIS、SDLC、ERP、BOM、MRP、ECN、NPI、甘特圖 | 四項 Excel 製造業模擬實作 |
+| 數學建模與空間分析 | GIS、R、Moran's I、LISA、排列檢定、隨機抽樣、WMA、DP、BFS、最小成本流、離散最佳化 | 空間分布、交通及供應鏈模擬、ETF 配息分析 |
+| 數位產品與系統開發 | HTML、CSS、JavaScript、Python、Vue 3、React、Three.js、Astro、Docusaurus、SQLite | 互動網站、需求工具、知識庫 |
+| 自動化、版本控制與測試 | Git、GitHub Actions、Node.js、Bash、Ubuntu、Playwright、pytest | BOM 比對、報表自動化、測試與部署 |
+| 資料治理與資訊安全 | SHA-256、CodeQL、來源及時效驗證、ISO 27001 參考架構 | 完整性驗證、靜態安全分析與風險評估探索 |
+
+以上涵蓋行政與 Excel 實務、自主學習及 AI 協作專案；不代表已具備所有工具的獨立熟練操作能力或企業系統實務經驗。
 
 ### 3. Project Portfolio｜作品集
 
-- 列出七項自主專案，提供網站或 GitHub 原始碼連結。
+- 列出八項自主專案，提供網站或 GitHub 原始碼連結。
 - 使用 `ProjectCard.astro` 呈現專案的用途、技術標籤與連結，專案資料集中於 `src/data/projects.js`。
-- 作品卡牌使用 CSS 樣式、懸停效果與響應式排版。
+- 作品卡牌統一呈現開發目的、實作成果、個人貢獻、技術標籤及連結，使用響應式排版。
 
 ### 4. Case Studies｜專案案例管理
 
 - 代表作品案例改用 **Astro Content Collections + Markdown** 維護，一個專案對應一份檔案。
 - 每篇案例記錄背景、問題與需求、系統設計、驗證與限制及下一步，保留中英文內容。
 - 透過 `src/content.config.ts` 驗證標題、摘要與網址欄位；`npm run build` 也會先檢查案例段落格式。
-- 首頁七張作品卡牌仍由 `src/data/projects.js` 管理，**與 Case Studies 的 Markdown 是兩套不同用途的內容**。
+- 首頁八張作品卡牌仍由 `src/data/projects.js` 管理，**與 Case Studies 的 Markdown 是兩套不同用途的內容**。
 - [閱讀 Case Studies](https://violet720.github.io/Ying-Siou-Hong-personal-profile/case-studies/) · [新增與維護說明](docs/portfolio-content-guide.md)
 
 ### 5. Experience & Certifications｜經歷與證書
 
 - 整理行政工讀、課程助教、英語教學及籃球裁判經歷。
-- 收錄 British Council B1 英語能力證明及學術倫理研習紀錄。
+- 收錄 British Council EnglishScore Speaking（CEFR B1、354 分）、C 級籃球運動裁判證及臺灣學術倫理教育資源中心修課證明（6 小時、18 單元）。
+- 證書採文字連結，不於首頁直接展開圖片或 PDF；提供 Save PDF 功能。
 
 ### 6. Automated Deployment｜自動部署
 
@@ -90,7 +102,7 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 ### Astro Migration & Visual Refresh｜框架遷移與視覺改版
 
 - **框架重構：** Hugo → Astro 5。首頁使用 `src/pages/index.astro`，卡牌使用 `ProjectCard.astro`。
-- **資料與介面分離：** 七個作品的名稱、介紹、技術標籤與連結集中於 `src/data/projects.js`。
+- **資料與介面分離：** 八個作品的名稱、介紹、技術標籤與連結集中於 `src/data/projects.js`。
 - **視覺設計：** 重新調整 Hero 標題、首頁操作入口及照片外框，並使用 CSS 為原有專案繪製不同色系封面。
 - **持續部署：** Node.js 22、GitHub Actions、Astro 靜態建置與 GitHub Pages；已設定專案子路徑。
 - **變更紀錄：** [Astro 重構 PR #1](../../pull/1) · [視覺改版 PR #2](../../pull/2)。
@@ -98,15 +110,16 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 
 ## 04. Project Portfolio｜專案總覽
 
-| Project | Scope | Stack / Practice | Links |
+| Project | Scope / Outcome | Stack / Practice | Links |
 | --- | --- | --- | --- |
-| **Xibei Stories**《曾文溪北，沓沓仔行》 | 臺南溪北文化資訊整合；12 個行政區、3D／2D 探索與故事導覽 | JavaScript、Three.js、JSON、Node.js、GitHub Actions、CodeQL | [Live](https://violet720.github.io/xibei-stories-/) / [Source & Docs](https://github.com/violet720/xibei-stories-) |
-| **Requirement Translator** | 模糊需求辨識、澄清問題與確認流程原型 | JavaScript、Rule-based analysis | [Source](https://github.com/violet720/Requirement-Translator) |
-| **WordSpark** | 英語單字互動練習與題庫 | HTML、CSS、JavaScript | [Live](https://violet720.github.io/WordSpark-An-Interactive-Vocabulary-Learning-App/) |
-| **Violet's MIS Lab** | MIS、ERP、系統分析與資訊管理知識整理 | Docusaurus、Markdown | [Live](https://violet720.github.io/violet-mis-lab/) |
-| **Violet's Literature**《尚未裝訂。》 | 個人寫作與數位內容展示 | Web UI、內容架構 | [Live](https://violet720.github.io/Violet-s-Literature/) |
-| **Taiwan ETF Monitor & Dividend Cash Flow Planner** | 行情與折溢價監控、年度配息預估、月現金流及配置分析 | Python、SQLite、JavaScript、WMA、OR、LLM 手動交接 | [Live](https://violet720.github.io/tw-etf-rebalancer/) / [Source](https://github.com/violet720/tw-etf-rebalancer) |
-| **Project Engineer Learning** | BOM、NPI、MRP、物料及企業資訊系統自主學習；後續實作規劃 | Excel、BOM、ERP / PLM（學習中） | [Source](https://github.com/violet720/Project-Engineer-learning) |
+| **Xibei Stories《曾文溪北，沓沓仔行》** | 整合16區、46筆探索項目、13篇故事、24筆文化關聯；建立3D／2D導覽、GIS與空間統計，擷取337筆診所資料。醫療可及性模型仍待驗證。 | JavaScript、Three.js、Vue 3、Leaflet · GIS、Python、R · 離線統計 | [Project](https://violet720.github.io/xibei-stories-/) |
+| **Project Engineer Learning** | 完成BOM、MRP、ECN、NPI四項Excel模擬實作；自動比對摘要兩次核對符合預期（50%→75%）。 | Excel、BOM / MRP / NPI、ECR / ECN、ERP · Learning、Python · AI-assisted、GitHub Actions | [Project](https://github.com/violet720/Project-Engineer-learning) |
+| **Workflow Automation Lab** | 移植BOM自動比對案例，建立CSV輸入、Python比對、GitHub Actions觸發及報表輸出流程；獨立專案仍待重新驗證。 | Python、CSV、GitHub Actions、Excel、Functional Testing | [Project](https://github.com/violet720/Workflow-Automation-Lab) |
+| **Requirement Translator** | 建立規則式需求辨識、澄清問題、使用者故事與驗收條件的初步雛型；完整確認機制仍在規劃。 | HTML、CSS、JavaScript、Rules-based Logic | [Project](https://github.com/violet720/Requirement-Translator) |
+| **Taiwan ETF Monitor & Dividend Cash Flow Planner** | 整合行情、折溢價、配息月曆與WMA預估，利用統計及離散最佳化比較配置；LLM採手動交接，不執行真實交易。 | Python、SQLite、JavaScript、WMA、Operations Research、LLM · Manual Handoff、pytest、GitHub Actions | [Project](https://violet720.github.io/tw-etf-rebalancer/) |
+| **Violet's MIS Lab** | 建立MIS、SDLC、ERP、資訊安全與研究筆記的數位知識庫。 | Docusaurus、React、JavaScript、MDX | [Project](https://violet720.github.io/violet-mis-lab/) |
+| **WordSpark** | 建立全班搶答、個人輸入、自訂題庫、倒數挑戰與當次錯題再練習；尚未正式驗證學習成效。 | HTML、CSS、JavaScript、localStorage | [Project](https://violet720.github.io/WordSpark-An-Interactive-Vocabulary-Learning-App/) |
+| **Violet's Literature** | 建立可持續編輯的個人文學網站。 | HTML、CSS、JavaScript、GitHub Pages | [Project](https://violet720.github.io/Violet-s-Literature/) |
 
 ## 05. Engineering Practice｜工程實作
 
@@ -114,12 +127,14 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 
 | Area | Implementation | Reference |
 | --- | --- | --- |
-| Frontend | HTML、CSS、JavaScript；Three.js／WebGL 互動場景 | [Xibei Stories](https://github.com/violet720/xibei-stories-) |
+| Frontend | HTML、CSS、JavaScript；Three.js／WebGL、Vue 3 互動介面 | [Xibei Stories](https://github.com/violet720/xibei-stories-) |
 | Data Modeling | JSON 資料分離、ID 與資料關聯、內容來源欄位 | [Xibei Stories README](https://github.com/violet720/xibei-stories-) |
 | Version Control | Git branches、Commits、Pull Requests | [PR #6](https://github.com/violet720/xibei-stories-/pull/6) |
-| Testing | Node.js Test Runner、Playwright／Chromium | [Xibei Stories](https://github.com/violet720/xibei-stories-) |
+| Testing | Node.js Test Runner、Playwright／Chromium、pytest | [Xibei Stories](https://github.com/violet720/xibei-stories-) |
 | CI / Deployment | GitHub Actions（Ubuntu runner）、GitHub Pages | [Portfolio workflow](.github/workflows/hugo.yml) |
 | Local Development | macOS Terminal、Git、Node.js | [Xibei PR #6](https://github.com/violet720/xibei-stories-/pull/6) |
+| Workflow Automation | CSV、Python、GitHub Actions；模擬 BOM 比對與人工摘要核對 | [Workflow Automation Lab](https://github.com/violet720/Workflow-Automation-Lab) |
+| Mathematical Modeling | GIS 空間統計、隨機抽樣、動態規劃、最小成本流、WMA 與離散最佳化 | [溪北數學文件](https://github.com/violet720/xibei-stories-/tree/main/docs) · [ETF 模型](https://github.com/violet720/tw-etf-rebalancer) |
 
 ### Development Workflow｜開發流程
 
@@ -195,6 +210,8 @@ SHA-256 僅用於比對檔案內容，不驗證資料真實性或更新者身分
 | --- | --- |
 | 地方文化資訊分散 | 以「行政區 → 探索項目 → 故事」設計資訊架構 |
 | 地方資料需要來源與維護紀錄 | 整理 JSON 欄位、來源資訊、變更追蹤及完整性檢查 |
+| 高齡化及公共服務資源配置 | 運用人口資料、GIS、空間統計及交通模型探索問題；尚非正式政策成效評估 |
+| 製造業物料及進度管理 | 以 Excel 模擬 BOM、MRP、ECN、NPI，延伸至自動比對流程 |
 | 跨角色需求描述不一致 | 在 Requirement Translator 中實作規則分析及澄清問題 |
 | 教學練習缺乏互動 | 以 WordSpark 設計題庫與單字互動流程 |
 
@@ -209,7 +226,7 @@ src/pages/index.astro ─────────┐
 src/components/ProjectCard.astro ─┤
 src/data/projects.js ──────────┤──> Astro build (npm run build)
 src/styles/global.css ────────┤                │
-public/images/profile.jpg ────┘                ▼
+static/images/profile.jpg ────┘                ▼
                                         dist/ → GitHub Pages
                                                ▲
                                         GitHub Actions
@@ -220,7 +237,7 @@ public/images/profile.jpg ────┘                ▼
 | --- | --- |
 | [`src/pages/index.astro`](src/pages/index.astro) | 首頁、導覽與內容區塊 |
 | [`src/components/ProjectCard.astro`](src/components/ProjectCard.astro) | 可重複使用的專案卡牌 |
-| [`src/data/projects.js`](src/data/projects.js) | 七項專案介紹、技術標籤與連結 |
+| [`src/data/projects.js`](src/data/projects.js) | 八項專案介紹、技術標籤與連結 |
 | [`src/content/case-studies/`](src/content/case-studies/) | 各專案案例 Markdown 與新增範本 |
 | [`src/content.config.ts`](src/content.config.ts) | Astro Content Collections 欄位與網址驗證 |
 | [`src/pages/case-studies/`](src/pages/case-studies/) | 案例列表及詳細頁面 |
@@ -246,7 +263,7 @@ src/pages/case-studies/ → GitHub Pages
 
 - [案例範本](src/content/case-studies/_template.md)：複製後以專案英文識別名命名，例如 `my-project.md`。
 - [內容維護指南](docs/portfolio-content-guide.md)：包含必填欄位、段落格式、建置與發布步驟。
-- 現有 Markdown 案例：Xibei Stories、WordSpark、Requirement Translator；新增案例不需修改 Case Studies 的頁面程式。
+- 現有 Markdown 案例：Xibei Stories、WordSpark、Requirement Translator、Taiwan ETF Monitor；新增案例不需修改 Case Studies 的頁面程式。
 - 這套流程只管理案例文章，首頁卡牌仍使用 `src/data/projects.js`，所以新增案例不會自動新增首頁卡牌。
 
 ### Deployment｜部署流程
