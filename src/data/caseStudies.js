@@ -2,8 +2,8 @@ export const caseStudies = [
   {
     "slug": "xibei-stories",
     "title": "Xibei Stories｜曾文溪北，沓沓仔行",
-    "url": "https://violet720.github.io/xibei-stories-/",
-    "source": "https://github.com/violet720/xibei-stories-",
+    "url": "https://violet720.github.io/xibei-stories/",
+    "source": "https://github.com/violet720/xibei-stories",
     "sections": [
       [
         "Background｜背景",

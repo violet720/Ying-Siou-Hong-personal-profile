@@ -132,7 +132,7 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 
 **研究限制：** 醫療可及性模型、診所定位及完整交通成本仍待驗證；供應鏈與部分地景功能為模擬，不代表已完成正式政策成效評估。
 
-[Live Demo｜探索溪北小島](https://violet720.github.io/xibei-stories-/) · [Source & Docs｜原始碼與研究文件](https://github.com/violet720/xibei-stories-) · [Spatial Analysis｜空間統計](https://violet720.github.io/xibei-stories-/spatial.html)
+[Live Demo｜探索溪北小島](https://violet720.github.io/xibei-stories/) · [Source & Docs｜原始碼與研究文件](https://github.com/violet720/xibei-stories) · [Spatial Analysis｜空間統計](https://violet720.github.io/xibei-stories/spatial.html)
 
 ### Other Projects｜其他自主實作
 
@@ -152,14 +152,14 @@ Three.js、Playwright、CodeQL、SHA-256 為其他 repository 的實作項目，
 
 | Area | Implementation | Reference |
 | --- | --- | --- |
-| Frontend | HTML、CSS、JavaScript；Three.js／WebGL、Vue 3 互動介面 | [Xibei Stories](https://github.com/violet720/xibei-stories-) |
-| Data Modeling | JSON 資料分離、ID 與資料關聯、內容來源欄位 | [Xibei Stories README](https://github.com/violet720/xibei-stories-) |
-| Version Control | Git branches、Commits、Pull Requests | [PR #6](https://github.com/violet720/xibei-stories-/pull/6) |
-| Testing | Node.js Test Runner、Playwright／Chromium、pytest | [Xibei Stories](https://github.com/violet720/xibei-stories-) |
+| Frontend | HTML、CSS、JavaScript；Three.js／WebGL、Vue 3 互動介面 | [Xibei Stories](https://github.com/violet720/xibei-stories) |
+| Data Modeling | JSON 資料分離、ID 與資料關聯、內容來源欄位 | [Xibei Stories README](https://github.com/violet720/xibei-stories) |
+| Version Control | Git branches、Commits、Pull Requests | [PR #6](https://github.com/violet720/xibei-stories/pull/6) |
+| Testing | Node.js Test Runner、Playwright／Chromium、pytest | [Xibei Stories](https://github.com/violet720/xibei-stories) |
 | CI / Deployment | GitHub Actions（Ubuntu runner）、GitHub Pages | [Portfolio workflow](.github/workflows/hugo.yml) |
-| Local Development | macOS Terminal、Git、Node.js | [Xibei PR #6](https://github.com/violet720/xibei-stories-/pull/6) |
+| Local Development | macOS Terminal、Git、Node.js | [Xibei PR #6](https://github.com/violet720/xibei-stories/pull/6) |
 | Workflow Automation | CSV、Python、GitHub Actions；模擬 BOM 比對與人工摘要核對 | [Workflow Automation Lab](https://github.com/violet720/Workflow-Automation-Lab) |
-| Mathematical Modeling | GIS 空間統計、隨機抽樣、動態規劃、最小成本流、WMA 與離散最佳化 | [溪北數學文件](https://github.com/violet720/xibei-stories-/tree/main/docs) · [ETF 模型](https://github.com/violet720/tw-etf-rebalancer) |
+| Mathematical Modeling | GIS 空間統計、隨機抽樣、動態規劃、最小成本流、WMA 與離散最佳化 | [溪北數學文件](https://github.com/violet720/xibei-stories/tree/main/docs) · [ETF 模型](https://github.com/violet720/tw-etf-rebalancer) |
 
 ### Development Workflow｜開發流程
 
@@ -181,7 +181,7 @@ CI → Deployment
 
 ## 06. Security & Data Integrity｜資訊安全與資料完整性
 
-資安相關實作集中於 [Xibei Stories](https://github.com/violet720/xibei-stories-)；以下將修補與完整性驗證分開記錄。
+資安相關實作集中於 [Xibei Stories](https://github.com/violet720/xibei-stories)；以下將修補與完整性驗證分開記錄。
 
 ### Case 01｜CodeQL Alert Remediation
 
@@ -190,7 +190,7 @@ CI → Deployment
 | Problem | CodeQL 對 `tests/source.test.mjs` 的 Regex HTML 解析提出 `js/bad-tag-filter` 警示（2026-12-11）。 |
 | Fix | 使用 `parse5` 解析 HTML 文件節點，取代正規表示式處理。 |
 | Verification | Smoke Test、Playwright 測試及 CodeQL 重新掃描；警示狀態為 Fixed。 |
-| Reference | [Xibei Stories PR #2](https://github.com/violet720/xibei-stories-/pull/2) |
+| Reference | [Xibei Stories PR #2](https://github.com/violet720/xibei-stories/pull/2) |
 
 警示出現在測試程式，不能推論正式網站存在已確認的 XSS 漏洞。
 
@@ -202,7 +202,7 @@ CI → Deployment
 | Implementation | 使用 Node.js `node:crypto` 計算 SHA-256 digest，與 `security/data-integrity.json` 的基準值比對。 |
 | Scope | `districts.json`、`attractions.json`、`stories.json`、`district-relations.json`。 |
 | Verification | macOS 本機比對 PASS；Ubuntu CI 通過並合併 PR #6。 |
-| Reference | [Xibei Stories PR #6](https://github.com/violet720/xibei-stories-/pull/6) |
+| Reference | [Xibei Stories PR #6](https://github.com/violet720/xibei-stories/pull/6) |
 
 ```text
 data/*.json → SHA-256 digest → baseline comparison

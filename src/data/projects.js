@@ -3,7 +3,7 @@ export const projects = [
   {
     "number": "01 · PUBLIC ADMINISTRATION × INFORMATION MANAGEMENT",
     "title": "Xibei Stories",
-    "url": "https://violet720.github.io/xibei-stories-/",
+    "url": "https://violet720.github.io/xibei-stories/",
     "tech": [
       "JavaScript",
       "Three.js",

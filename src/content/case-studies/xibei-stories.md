@@ -1,7 +1,7 @@
 ---
 title: "Xibei Stories｜曾文溪北，沓沓仔行"
-url: "https://violet720.github.io/xibei-stories-/"
-source: "https://github.com/violet720/xibei-stories-"
+url: "https://violet720.github.io/xibei-stories/"
+source: "https://github.com/violet720/xibei-stories"
 summaryZh: "我在臺南溪北成長，曾因當地資源較少、發展較慢而感到失望。學習資訊技術後，我試著整理分散的地方文化與景點資訊，做成可以探索的網站。"
 summaryEn: "I grew up in northern Tainan and often felt frustrated by the limited resources and slower pace of development. As I began learning web development, I tried bringing scattered local stories and places together in one website."
 ---
